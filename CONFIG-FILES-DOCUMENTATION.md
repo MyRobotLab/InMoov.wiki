@@ -6,7 +6,7 @@ It is usefull to easy update the whole script anytime, without lost personnal pa
 
 *** Technical description ***  
 
-;----------------------------- Inmoov.config ----------------------------------------  
+;----------------------------- MAIN CONFIGURATION ----------------------------------------  
 Inside main folder  
 
 **ScriptType** > Arduino configuration  
