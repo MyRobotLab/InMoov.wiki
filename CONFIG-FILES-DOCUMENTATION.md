@@ -84,8 +84,6 @@ Usefull to control power of your nervoboard with relay
 ;----------------------------- INMOOV LIFE and AUTOMATION ----------------------------------------    
 Inside InmoovLife folder ( wip )  
 
-;----------------------------- INMOOV LIFE CONFIGURATION ----------------------------------------
-
 [**AUTOLISTEN**] > auto restart chrome red button  
 Activated  
 True/False  
