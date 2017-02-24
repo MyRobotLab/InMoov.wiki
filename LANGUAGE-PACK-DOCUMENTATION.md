@@ -10,7 +10,9 @@ https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePac
 https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/inmoovVocal/ear.addCommand
 
 - Chatbot  
-https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/inmoovVocal/bots
+https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/inmoovVocal/bots  
+
+We can find basical globalized aiml here : http://alicebot.wikidot.com/
 
 
 
