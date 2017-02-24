@@ -29,6 +29,7 @@ MyLeftPort=COMX
 
 **ForceArduinoIsConnected** >  bypass arduino verification   
 True / False  
+
 [VOCAL]  
 **EarInterpretEngine**=ear.AddCommand   
 ;ear.addCommand : it's is hardcoded text, very simple to use and script  
