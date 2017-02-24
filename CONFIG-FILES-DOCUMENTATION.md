@@ -69,10 +69,10 @@ Inside services folder
 
 **isNeopixelActivated** > functionality activation  
 True/False  
-**NeopixelMaster** > On witch arduino RX/TX is connected ?  
+**NeopixelMaster** > On witch arduino RX/TX is connected ?    
 left/right  
 **NeopixelMasterPort** > On witch port RX/TX is connected ? 
-SerialX 
+SerialX  
 **pin** > On witch pin neopixel is connected ?  
 
 **NervoBoardRelay.config** :  
