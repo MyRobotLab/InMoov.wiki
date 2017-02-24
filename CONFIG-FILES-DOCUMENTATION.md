@@ -1,10 +1,9 @@
+*** Technical description ***  
+
 In the script all personnal parameters are stored into config files.  
 Personnal parameter is , exemple : servo map, arduino ports, language etc...  
 At first start, config files have a .default extension and are renamed to .config, only if a .config doesn't exist.  
-It is usefull to easy update the whole script anytime, without lost personnal paramètres.  
-
-
-*** Technical description ***  
+It is usefull to easy update the whole script anytime, without lost personnal parameters.  
 
 ;----------------------------- MAIN CONFIGURATION ----------------------------------------  
 Inside main folder  
@@ -38,11 +37,9 @@ True / False
 ;ear.addCommand : it's is hardcoded text, very simple to use and script  
 ;chatbot : Very powefull AIML engine  
 
-**EarEngine**=WebkitSpeechRecognition  
-;WebkitSpeechRecognition or Sphinx  
-
-**IsMute**=0 ( don’t speak about robot startup routine )  
-[GENERAL]  
+**EarEngine** >  WebkitSpeechRecognition or Sphinx  
+**IsMute** ( don’t speak about robot startup routine )  
+True / False  
 **LoadingPicture** >   myrobotlab logo at startup   
 True / False  
 **StartupSound** >  custom sound at startup  
