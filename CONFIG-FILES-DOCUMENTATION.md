@@ -1,12 +1,12 @@
-CONFIG FILES DOCUMENTATION
-In the script all personnal parameters are stored into config files.
-Personnal parameter is , exemple : servo map, arduino ports, language etc...
-At first start, config files have a .default extension and are renamed to .config, only if a .config doesn't exist.
-It is usefull to easy update the whole script anytime, without lost personnal parameters.
-;----------------------------- BASIC CONFIGURATION ----------------------------------------
+In the script all personnal parameters are stored into config files.  
+Personnal parameter is , exemple : servo map, arduino ports, language etc...  
+At first start, config files have a .default extension and are renamed to .config, only if a .config doesn't exist.  
+It is usefull to easy update the whole script anytime, without lost personnal paramètres.  
 
-[MAIN] 
-ScriptType > Arduino configuration
+
+*** Technical description ***  
+
+************ScriptType ************> Arduino configuration
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side
 ; LeftSide: connect one arduino ( called left) to use head / inmoov left side
 ; NoArduino: vocal Only / not implemented yet
