@@ -7,12 +7,12 @@ It is usefull to easy update the whole script anytime, without lost personnal pa
 *** Technical description ***  
 
 ;----------------------------- Inmoov.config ----------------------------------------  
-Inside main folder
+Inside main folder  
 
 **ScriptType** > Arduino configuration  
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side  
 ; LeftSide: connect one arduino ( called left) to use head / inmoov left side  
-; NoArduino: vocal Only / not implemented yet  
+; NoArduino: vocal Only, usefull to test chatbot 
 ; Full: Both side arduinos connected  
 
 **MyvoiceTTS** > text to speech engine  
@@ -47,12 +47,13 @@ True / False
 True / False  
 **StartupSound** >  custom sound at startup  
 True / False  
-**IuseLinux** >  some tweaks if u use linux based system or mac  
+**IuseLinux** >  some tweaks if you use linux based system or mac  
 True / False  
 **LaunchSwingGui** > chose if SwingGui open up, you can disable it to speedup, maybe ?  
 True / False  
+
 ;----------------------------- SKELETON CONFIGURATION ----------------------------------------  
-Inside inmoovSkeleton folder
+Inside inmoovSkeleton folder  
 
 **[SERVO_MINIMUM_MAP_OUTPUT]** > your servos minimal limits    
 **[SERVO_MAXIMUM_MAP_OUTPUT]** > your servos maximal limits  
@@ -62,6 +63,19 @@ Inside inmoovSkeleton folder
 **[SERVO_INVERTED]** > you can invert a servo here  
 **[MINIMUM_MAP_INPUT]** > used to tweak the map calculation  
 **[MAX_VELOCITY]** > The maximum speed your servo can move without breaking anything
-**[SERVO_PIN]** > force a non standard Inmoov pin
+**[SERVO_PIN]** > force a non standard Inmoov pin  
 
+;----------------------------- SERVICES CONFIGURATION ----------------------------------------  
+Inside services folder  
+**NeoPixel.config** :  
 
+[MAIN]
+**isNeopixelActivated** > functionality activation  
+True/False  
+**NeopixelMaster** > On witch arduino RX/TX is connected ?  
+left/right  
+**NeopixelMasterPort** > On witch port RX/TX is connected ? 
+SerialX 
+
+[NEOPIXEL]  
+**pin** > On witch pin neopixel is connected ?  
