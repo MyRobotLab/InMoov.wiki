@@ -67,15 +67,34 @@ Inside inmoovSkeleton folder
 
 ;----------------------------- SERVICES CONFIGURATION ----------------------------------------  
 Inside services folder  
+
 **NeoPixel.config** :  
 
-[MAIN]
 **isNeopixelActivated** > functionality activation  
 True/False  
 **NeopixelMaster** > On witch arduino RX/TX is connected ?  
 left/right  
 **NeopixelMasterPort** > On witch port RX/TX is connected ? 
 SerialX 
-
-[NEOPIXEL]  
 **pin** > On witch pin neopixel is connected ?  
+
+**NervoBoardRelay.config** :  
+Usefull to control power of your nervoboard with relay  
+
+;----------------------------- INMOOV LIFE and AUTOMATION ----------------------------------------    
+Inside InmoovLife folder ( wip )  
+
+;----------------------------- INMOOV LIFE CONFIGURATION ----------------------------------------
+
+[**AUTOLISTEN**] > auto restart chrome red button  
+Activated  
+True/False  
+TimerValue=15000  
+
+[**HEALTHCHECK**]  > wip robot heatlh check  
+Activated=True  
+TimerValue=60000  
+
+[**MOVEHEADRANDOM**] > ramdom move the head while speaking  
+RobotCanMoveHeadWhileSpeaking=True
+
