@@ -8,8 +8,8 @@ Open Inmoov.config and setup your com port name Inside MyRightPort
 
 3/ Change Language  
 Exemple, if you want a french version setup options like this  
-MyLanguage=fr  
-MyvoiceType=upmc-pierre-hsmm  
+`MyLanguage=fr  `  
+`MyvoiceType=upmc-pierre-hsmm ` 
 
 4/ You can play with Inmoov.py to change what the robot ear and say if you want  
 `ear.addCommand(u"**open your finger**", "python", "fingeropen")  `  
