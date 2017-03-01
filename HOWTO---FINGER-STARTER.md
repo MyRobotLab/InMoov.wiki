@@ -2,6 +2,7 @@
 
 1/ **Setup software** : https://github.com/MyRobotLab/inmoov/wiki/HOWTO---SETUP-&-PREREQUISITES  
 2/ **Configure the program to use your arduino** :  
+Go Inside inmoovScript folder  
 Open Inmoov.config and setup your com port name Inside MyRightPort  
 
 ![](http://www.myai.cloud/comport.jpg)  
