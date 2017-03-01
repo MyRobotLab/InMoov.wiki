@@ -1,4 +1,4 @@
-## Fingerstarter = Control one arduino and servo with basical skills  
+## Fingerstarter = Control a servo with basical skills  
 
 1/ **Setup software** : https://github.com/MyRobotLab/inmoov/wiki/HOWTO---SETUP-&-PREREQUISITES  
 2/ **Configure the program to use your arduino** :  
