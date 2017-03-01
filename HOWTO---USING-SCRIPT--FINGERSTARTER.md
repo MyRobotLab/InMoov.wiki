@@ -13,8 +13,8 @@ Exemple, if you want a french version setup options like this
 `MyvoiceType=upmc-pierre-hsmm ` 
 
 4/ You can play with **Inmoov.py** to change what the robot ear and say if you want  
-`ear.addCommand("**open your finger**", "python", "fingeropen")  `  
-`>> ear.addCommand("**lève le doigt**", "python", "fingeropen")  `
+`ear.addCommand("open your finger", "python", "fingeropen")  `  
+`>> ear.addCommand("lève le doigt", "python", "fingeropen")  `
 
 `def fingeropen():  `  
   `i01.moveHand("right",0,0,0,0,0)`  
