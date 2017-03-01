@@ -7,6 +7,8 @@ Open Inmoov.config and setup your com port name Inside MyRightPort
 
 ![](http://www.myai.cloud/comport.jpg)  
 
+### OPTIONAL
+
 3/ **Change Language** 
 Exemple, if you want a french version setup options like this  
 `MyLanguage=fr  `  
