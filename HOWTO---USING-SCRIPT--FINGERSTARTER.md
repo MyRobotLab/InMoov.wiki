@@ -14,7 +14,7 @@ Exemple, if you want a french version setup options like this
 `MyLanguage=fr  `  
 `MyvoiceType=upmc-pierre-hsmm ` 
 
-4/ You can play with **Inmoov.py** to change what the robot ear and say
+4/ You can play with **Inmoov.py** to change what the robot ear and say  
 `ear.addCommand("open your finger", "python", "fingeropen")  `  
 `>> ear.addCommand("lève le doigt", "python", "fingeropen")  `
 
