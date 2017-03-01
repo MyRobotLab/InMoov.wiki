@@ -19,5 +19,5 @@ Exemple, if you want a french version setup options like this
 `>> ear.addCommand("lève le doigt", "python", "fingeropen")  `
 
 `def fingeropen():  `  
-   `i01.moveHand("right",0,0,0,0,0)`  
-   `talkBlocking("**ok I open my finger**")`  
+   `  i01.moveHand("right",0,0,0,0,0)`  
+   `  talkBlocking("ok I open my finger")`  
