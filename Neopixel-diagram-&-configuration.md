@@ -5,7 +5,7 @@ You have 2 options to connect this 3rd arduino , Using RX/TX pin or direct USB
 ***
 
 Setup:  
-- **Using usb cable  **
+- *Using usb cable*
 1: Plug Neopixel wires like this ( you can use optional 1000 µF, 6.3V capacitor ) :  
 ![neopixel arduino](http://www.myai.cloud/neopixel_arduino.jpg)  
 2: Upload MRLcomm Inside the dedicated arduino  
@@ -20,7 +20,7 @@ Setup:
 `pin=2`  
 `numberOfPixel=16`  
 
-- **Using RX/TX connection  **  
+- *Using RX/TX connection*  
 It is usefull if you don't have enough usb port  
 
 First you need to connect arduino slave to arduino master like this
