@@ -1,7 +1,7 @@
 source : http://myrobotlab.org/service/NeoPixel  
 Tu use a neopixel you need a dedicated arduino. A small one , Arduino Nano or promini is enough.  
 
-You have 2 options to connect this 3rd arduino , Using RX/TX pin or direct USB
+You have 2 options to connect this 3rd arduino , Using RX/TX ( master - slave arduino ) or direct USB
 
 ***
 
