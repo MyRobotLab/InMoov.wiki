@@ -22,6 +22,8 @@ Setup:
 `pin=2`  
 `numberOfPixel=16`  
 
+***
+
 - **Using RX/TX connection**  
 
 It is usefull if you don't have enough usb port  
