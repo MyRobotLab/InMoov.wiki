@@ -22,7 +22,8 @@ Setup:
 `pin=2`  
 `numberOfPixel=16`  
 
-- *Using RX/TX connection*  
+- **Using RX/TX connection**  
+
 It is usefull if you don't have enough usb port  
 
 First you need to connect arduino slave to arduino master like this
