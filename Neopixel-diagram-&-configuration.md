@@ -28,7 +28,20 @@ Setup:
 
 It is usefull if you don't have enough usb port  
 
-First you need to connect arduino slave to arduino master like this
-![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg)
+1: you need to connect arduino slave to arduino master like this
+![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg)  
+2: Upload MRLcomm Inside the dedicated arduino
+3: Activate Neopixel Inside services/neopixel.config like this  
+( change of course NeopixelMasterPort=Serial2,NeopixelMaster=left/right and pin=2 to Your values )
+
+`[MAIN]`  
+`isNeopixelActivated=1`    
+`NeopixelMasterPort=COM5`
+`NeopixelMaster=left`  
+
+`[NEOPIXEL]`  
+`pin=2`  
+`numberOfPixel=16`  
+
 
 
