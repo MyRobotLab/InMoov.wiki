@@ -14,7 +14,7 @@ Setup:
 `[MAIN]`  
 `isNeopixelActivated=1`    
 `NeopixelMasterPort=COM5`  
-`;NeopixelMaster=right / left / other previously declared in arduino.py service`  
+
 `[NEOPIXEL]`  
 `pin=2`  
 `numberOfPixel=16`
