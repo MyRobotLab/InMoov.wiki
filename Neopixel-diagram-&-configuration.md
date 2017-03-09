@@ -36,7 +36,7 @@ It is usefull if you don't have enough usb port
 
 `[MAIN]`  
 `isNeopixelActivated=1`    
-`NeopixelMasterPort=COM5`
+`NeopixelMasterPort=COM5`  
 `NeopixelMaster=left`  
 
 `[NEOPIXEL]`  
