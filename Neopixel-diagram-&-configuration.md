@@ -32,11 +32,12 @@ It is usefull if you don't have enough usb port
 ![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg)  
 2: Upload MRLcomm Inside the dedicated arduino  
 3: Activate Neopixel Inside services/neopixel.config like this  
-( change of course NeopixelMasterPort=Serial2,NeopixelMaster=left/right and pin=2 to Your values )  
+( change of course NeopixelMaster=left/right and pin=2 to Your values )
+For information Serial2 ( RX2/TX2 ) is case sensitive 
 
 `[MAIN]`  
 `isNeopixelActivated=1`    
-`NeopixelMasterPort=COM5`  
+`NeopixelMasterPort=Serial2`  
 `NeopixelMaster=left`  
 
 `[NEOPIXEL]`  
