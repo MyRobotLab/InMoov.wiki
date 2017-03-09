@@ -72,11 +72,25 @@ True/False
 **NeopixelMaster** > On witch arduino RX/TX is connected ?    
 left/right  
 **NeopixelMasterPort** > On witch port RX/TX is connected ? 
-SerialX  
+COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
 **pin** > On witch pin neopixel is connected ?  
 
 **NervoBoardRelay.config** :  
-Usefull to control power of your nervoboard with relay  
+Usefull to control power of your nervoboard with relay
+
+**PIR.config** :  
+Human presence detector  
+`[MAIN]`  
+`isPirActivated=True`  
+
+`;witch arduino control pir :` 
+`PirControlerArduino=right`  
+`PirPin=23`  
+`PlayCurstomSoundIfDetection=True`  
+
+`[TWEAK]`  
+`;5 minutes after presence detected`  
+`HumanPresenceTimeout=300000`  
 
 ;----------------------------- INMOOV LIFE and AUTOMATION ----------------------------------------    
 Inside InmoovLife folder ( wip )  
