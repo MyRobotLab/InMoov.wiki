@@ -11,9 +11,9 @@ Setup:
 3: Activate Neopixel Inside services/neopixel.config like this  
 ( change of course NeopixelMasterPort=COM5 and pin=2 to Your values )
 
-`[MAIN]  
-isNeopixelActivated=1   
-NeopixelMasterPort=COM5
+`[MAIN]    
+isNeopixelActivated=1    
+NeopixelMasterPort=COM5  
 ;NeopixelMaster=right / left / other previously declared in arduino.py service  
 [NEOPIXEL]  
 pin=2  
