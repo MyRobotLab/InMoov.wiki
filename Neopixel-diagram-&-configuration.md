@@ -8,12 +8,12 @@ Setup:
 1: Plug Neopixel wires like this :  
 ![neopixel arduino](http://www.myai.cloud/neopixel_arduino.jpg)  
 2: Upload MRLcomm Inside the dedicated arduino  
-3: Activate Neopixel Inside services/neopixel.config  
-Change pin=2 and NeopixelMaster=COM5 of course  
+3: Activate Neopixel Inside services/neopixel.config like this  
+( change of course NeopixelMasterPort=COM5 and pin=2 to Your values )
+
 `[MAIN]  
 isNeopixelActivated=1   
-NeopixelMaster=COM5 
-NeopixelMasterPort=Serial1  
+NeopixelMasterPort=COM5
 ;NeopixelMaster=right / left / other previously declared in arduino.py service  
 [NEOPIXEL]  
 pin=2  
