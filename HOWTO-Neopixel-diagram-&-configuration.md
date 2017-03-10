@@ -1,4 +1,3 @@
-source : http://myrobotlab.org/service/NeoPixel  
 Tu use a neopixel you need a dedicated arduino. A small one , Arduino Nano or promini is enough.  
 
 You have 2 options to connect this 3rd arduino , Using **RX/TX** ( master - slave arduino ) or **direct USB**
@@ -30,7 +29,10 @@ Setup:
 It is usefull if you don't have enough usb port  
 
 1: you need to connect arduino slave to arduino master like this  
-![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg)  
+new nervo :  
+![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg) 
+old nervo :  
+![neopixel arduino](http://www.myai.cloud/oldnervo.jpg)   
 2: Upload MRLcomm Inside the dedicated arduino  
 3: Activate Neopixel Inside services/neopixel.config like this  
 ( change of course NeopixelMaster=left/right and pin=2 to Your values )
@@ -44,6 +46,8 @@ For information Serial2 ( RX2/TX2 ) is case sensitive
 `[NEOPIXEL]`  
 `pin=2`  
 `numberOfPixel=16`  
+
+source : http://myrobotlab.org/service/NeoPixel  
 
 
 
