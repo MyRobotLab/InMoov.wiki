@@ -3,10 +3,10 @@ We declare mrl services inside this folder. You can find config files about opti
 
 - **inmoovSkeleton**  
 Here we declare every parts of inmoov so we can start or not exemple left arm / head ...  
-Each part can be personalized about speed/min-max... with a config file . And inside each part you can find basic "minimal ear command"  
+Each part can be personalized about speed/min-max... with a config file . 
 
 - **inmoovLife**  
-There are functions inside about Inmoov timers and automation like rearm the red button of the webkitspeechreco or random head moves while speaking  
+There are functions inside about Inmoov timers and automation like rearm the red button of the voice recognition or random head moves while speaking  
 
 - **inmoovVocal**  
 Basic globalized ear.addcommands ( open your left hand etc ... )  
@@ -15,8 +15,8 @@ Optional globalized chatbot
 - **inmoovCustom**  
 Put your own commands and give Inmoov the life you want !  
 
-- **inmoovGestures**  
-All gestures from Gael
+- **inmoovGestures **  
+All gestures from Gael and complete functionalities of Inmoov - WIP 
 
 - **system/languagePack**  
 Globalisation
