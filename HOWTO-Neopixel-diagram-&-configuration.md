@@ -30,7 +30,8 @@ It is usefull if you don't have enough usb port
 
 1: you need to connect arduino slave to arduino master like this  
 new nervo :  
-![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg) 
+![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg)  
+
 old nervo :  
 ![neopixel arduino](http://www.myai.cloud/oldnervo.jpg)   
 2: Upload MRLcomm Inside the dedicated arduino  
