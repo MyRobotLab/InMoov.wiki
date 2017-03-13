@@ -14,18 +14,17 @@ SETUP
 This is some exemples:  
 
 1/ **I want to use leftArm + leftHand and I have only one arduino**  
-- set your values  :  
-file Inmoov.config  
+  
+- file Inmoov.config  
 `[MAIN]`  
 `ScriptType=LeftSide`  
 `[ARDUINO]`  
 `MyLeftPort=COM3`  
 
-file inmoovSkeleton\leftHand.config  
-- set your values  :  
+- file inmoovSkeleton\leftHand.config  
 
 `[MAIN]`  
-`isLeftHandActivated=False`  
+`isLeftHandActivated=1`  
 
 `[SERVO_MINIMUM_MAP_OUTPUT]`  
 `;your servo minimal limits`  
@@ -46,3 +45,45 @@ file inmoovSkeleton\leftHand.config
 `wrist=180  `  
 
 1/ **I want to use torso on the left arduino + rollneck mod on the right arduino**  
+
+- file Inmoov.config  
+
+`[MAIN]`  
+`ScriptType=Full`  
+`[ARDUINO]`  
+`MyLeftPort=COM3`  
+`MyRightPort=COM4` 
+
+- file inmoovSkeleton\torso.config  
+you can chose "left" or "right" into TorsoConnectedToArduino parameter
+
+`[MAIN]`  
+`isTorsoActivated=1`  
+`TorsoConnectedToArduino=left`  
+
+`[SERVO_MINIMUM_MAP_OUTPUT]`  
+`;your servo minimal limits`  
+`topStom=60`  
+`midStom=60`  
+
+`[SERVO_MAXIMUM_MAP_OUTPUT]`  
+`;your servo maximal limits`  
+`topStom=120`  
+`midStom=120`  
+
+- file inmoovSkeleton\torso.config  
+you can chose "left" or "right" into RollNeckArduino parameter  
+you can change servo pin : RollNeckPin  
+
+`[MAIN]`  
+`isRollNeckActivated=1`  
+
+`[ARDUINO]`  
+`RollNeckArduino=right`  
+`RollNeckPin=12`  
+
+`[SERVO_MINIMUM_MAP_OUTPUT]`  
+`RollNeck=20`  
+
+`[SERVO_MAXIMUM_MAP_OUTPUT]`  
+`RollNeck=100`  
