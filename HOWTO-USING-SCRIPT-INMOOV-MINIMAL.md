@@ -4,14 +4,14 @@ INMOOV MINIMAL
 
 Inmoov minimal is a modulable skeleton configuration, based on your current Inmoov progress.  
 
-Summary :  
+**Summary **:  
 
 - SETUP  
 - CONFIGURATION  
 - VOCAL COMMANDS  
 
 ***
-SETUP
+**SETUP**
 ***
 
 Prerequisites are a working fingerstarter configuration :  
@@ -19,7 +19,7 @@ Prerequisites are a working fingerstarter configuration :
 https://github.com/MyRobotLab/inmoov/wiki/HOWTO---USING-SCRIPT--FINGERSTARTER 
 
 ***
-CONFIGURATION
+**CONFIGURATION**
 ***
 
 This is some exemples:  
@@ -99,3 +99,17 @@ you can change servo pin : RollNeckPin
 
 `[SERVO_MAXIMUM_MAP_OUTPUT]`  
 `RollNeck=100`  
+
+***
+**VOCAL COMMANDS**
+***
+
+There is somme globalised vocal commands samples in this file :  
+https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_english.py  
+https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_french.py  
+...
+`ear.addCommand(u"look on your left side", "python", "lookleftside")` 
+
+
+
+
