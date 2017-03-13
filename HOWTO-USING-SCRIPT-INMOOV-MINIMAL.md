@@ -3,12 +3,23 @@ INMOOV MINIMAL
 ![](http://www.loriskumo.com/wp-content/uploads/4-briques.jpg)  
 
 Inmoov minimal is a modulable skeleton configuration, based on your current Inmoov progress.  
-Prerequisites are a working fingerstarter configuration :  
 
-https://github.com/MyRobotLab/inmoov/wiki/HOWTO---USING-SCRIPT--FINGERSTARTER  
+Summary :  
+
+- SETUP  
+- CONFIGURATION  
+- VOCAL COMMANDS  
 
 ***
 SETUP
+***
+
+Prerequisites are a working fingerstarter configuration :  
+
+https://github.com/MyRobotLab/inmoov/wiki/HOWTO---USING-SCRIPT--FINGERSTARTER 
+
+***
+CONFIGURATION
 ***
 
 This is some exemples:  
