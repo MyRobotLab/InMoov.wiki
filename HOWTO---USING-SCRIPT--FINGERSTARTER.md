@@ -1,4 +1,6 @@
+INMOOV FINGERSTARTER  
 
+![](http://inmoov.fr/wp-content/uploads/2015/07/finger-starter-kit.jpg)  
 
 1/ **Setup software** : https://github.com/MyRobotLab/inmoov/wiki/HOWTO---SETUP-&-PREREQUISITES  
 2/ **Configure the program and your arduino** :  
