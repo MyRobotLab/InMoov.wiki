@@ -101,14 +101,16 @@ you can change servo pin : RollNeckPin
 `RollNeck=100`  
 
 ***
-**VOCAL COMMANDS**
+**VOCAL COMMANDS**  
+`ear.addCommand(u"look on your left side", "python", "lookleftside")`
 ***
 
 There is somme globalised vocal commands samples in this file :  
-https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_english.py  
-https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_french.py  
+
+https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_english.py    
+https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_french.py   
 ...
-`ear.addCommand(u"look on your left side", "python", "lookleftside")` 
+ 
 
 
 
