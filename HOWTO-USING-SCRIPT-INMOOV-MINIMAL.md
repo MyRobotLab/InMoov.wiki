@@ -13,7 +13,7 @@ SETUP
 
 This is some exemples:  
 
-1/ **I want to use leftArm + leftHand and I have only one arduino**  
+### 1/ **I want to use leftArm + leftHand and I have only one arduino**  
   
 - file Inmoov.config  
 `[MAIN]`  
@@ -44,7 +44,7 @@ This is some exemples:
 `pinky=180`  
 `wrist=180  `  
 
-1/ **I want to use torso on the left arduino + rollneck mod on the right arduino**  
+### 2/ **I want to use torso on the left arduino + rollneck mod on the right arduino**  
 
 - file Inmoov.config  
 
