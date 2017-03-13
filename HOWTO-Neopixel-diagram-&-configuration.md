@@ -33,7 +33,11 @@ new nervo :
 ![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg)  
 
 old nervo :  
-![neopixel arduino](http://www.myai.cloud/oldnervo.jpg)   
+![neopixel arduino](http://www.myai.cloud/oldnervo.jpg)  
+
+neopixel:  
+![neopixel arduino](http://www.myai.cloud/neopixel_arduino.jpg) 
+ 
 2: Upload MRLcomm Inside the dedicated arduino  
 3: Activate Neopixel Inside services/neopixel.config like this  
 ( change of course NeopixelMaster=left/right and pin=2 to Your values )
