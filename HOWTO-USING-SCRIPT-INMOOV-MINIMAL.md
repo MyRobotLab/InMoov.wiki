@@ -4,7 +4,7 @@ INMOOV MINIMAL
 
 Inmoov minimal is a modulable skeleton configuration, based on your current Inmoov progress.  
 
-**Summary **:  
+**Summary** :  
 
 - SETUP  
 - CONFIGURATION  
