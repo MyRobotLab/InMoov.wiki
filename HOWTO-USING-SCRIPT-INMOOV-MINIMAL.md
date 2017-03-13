@@ -83,7 +83,7 @@ you can chose "left" or "right" into TorsoConnectedToArduino parameter
 `topStom=120`  
 `midStom=120`  
 
-- file inmoovSkeleton\torso.config  
+- file inmoovSkeleton\rollNeck.config  
 you can chose "left" or "right" into RollNeckArduino parameter  
 you can change servo pin : RollNeckPin  
 
