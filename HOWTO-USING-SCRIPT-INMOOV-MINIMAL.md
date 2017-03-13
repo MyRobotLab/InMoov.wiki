@@ -16,12 +16,14 @@ This is some exemples:
 ### 1/ **I want to use leftArm + leftHand and I have only one arduino**  
   
 - file Inmoov.config  
+
 `[MAIN]`  
 `ScriptType=LeftSide`  
 `[ARDUINO]`  
 `MyLeftPort=COM3`  
 
 - file inmoovSkeleton\leftHand.config  
+
 `[MAIN]`  
 `isLeftHandActivated=1`  
 
