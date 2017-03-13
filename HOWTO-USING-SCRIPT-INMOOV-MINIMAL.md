@@ -22,7 +22,6 @@ This is some exemples:
 `MyLeftPort=COM3`  
 
 - file inmoovSkeleton\leftHand.config  
-
 `[MAIN]`  
 `isLeftHandActivated=1`  
 
