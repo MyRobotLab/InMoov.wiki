@@ -9,6 +9,7 @@ Inmoov minimal is a modulable skeleton configuration, based on your current Inmo
 - SETUP  
 - CONFIGURATION  
 - VOCAL COMMANDS  
+- PROGRAMMING - TODO : API inmoov  
 
 ***
 **SETUP**
@@ -109,7 +110,14 @@ There is some preprogrammed globalised vocal commands samples in this file :
 
 https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_english.py    
 https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_french.py   
-...
+...  
+
+***
+**PROGRAMMING **  
+***
+
+Inside the file inmoovCustom.py you can add you own commands. In combination with other functionalities.
+TODO : API inmoov
  
 
 
