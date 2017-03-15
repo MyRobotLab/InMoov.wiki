@@ -35,14 +35,23 @@ UTILISATION
 By default "sleeping" action is sent after 5 minutes of human inactivity  
 If the robot is sleeping and if human is detected, "wakeup" action is sent. 
 
-file C_pir.py :  
+file services/C_pir.py :  
 
+`TIMER IS RESET IF HUMAN IS DETECTED`  
 `if pins[pin].value>0:`  
 `if not RobotIsSleeping:`  
 `humanDetected()`  
-			
+
+`IF ROBOT IS SLEEPING WAKUP IS CALLED`			
 `if RobotIsSleeping:`  
 `sleepModeWakeUp()`  
+
+file inmoovLife/sleepMode.py  
+
+`SLEEP ACTION IS CALLED BY A X SECONDS TIMER`  
+`def SleepTimerRoutine(timedata):`  
+	`if pirTimerStarted and not RobotIsSleeping:`  
+	`sleepModeSleep()`  
 
 
 
