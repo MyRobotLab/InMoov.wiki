@@ -3,6 +3,13 @@ todo todo todo
 
 
 ***
+ACTION IF OPENCV DETECT A FACE
+***
+file : facedetected.event  
+Any code you want
+
+
+***
 ACTION JUST BEFORE ROBOT GO TO SLEEP  
 ***
 file : sleep_mode.event  
