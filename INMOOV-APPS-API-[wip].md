@@ -22,6 +22,24 @@ file : wakup_mode.event
 Any code you want
 
 ***
+NEOPIXEL ACTION 
+***
+`PlayNeopixelAnimation("Animation Name", red, green, blue, speed)`  
+	
+        `#Animations;`  
+	`#"Color Wipe"`  
+	`#"Larson Scanner"`  
+	`#"Theater Chase"`  
+	`#"Theater Chase Rainbow"`  
+	`#"Rainbow"`  
+	`#"Rainbow Cycle"`  
+	`#"Flash Random"`  
+	`#"Ironman"`  
+
+	`#speed: 1-65535   1=full speed, 2=2x slower than 1, 10=10x slower than 1`
+
+	
+***
 VOCAL INTERRACTION  
 ***
 **ear interpretation**  
