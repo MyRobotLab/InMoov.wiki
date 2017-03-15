@@ -55,7 +55,7 @@ file inmoovLife/sleepMode.py
 
 `SLEEP ACTION IS CALLED BY A X SECONDS TIMER`  
 `def SleepTimerRoutine(timedata):`  
-	`if pirTimerStarted and not RobotIsSleeping:`  
+	`if pirTimerStarted and not RobotIsSleeping:`   
 	`sleepModeSleep()`  
 
 
