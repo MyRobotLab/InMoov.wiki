@@ -26,7 +26,7 @@ NEOPIXEL ACTION
 ***
 `PlayNeopixelAnimation("Animation Name", red, green, blue, speed)`  
 	
-        `#Animations;`  
+`#Animations;`  
 	`#"Color Wipe"`  
 	`#"Larson Scanner"`  
 	`#"Theater Chase"`  
