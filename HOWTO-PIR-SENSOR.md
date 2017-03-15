@@ -47,7 +47,7 @@ file services/C_pir.py :
 `if not RobotIsSleeping:`  
 `humanDetected()`  
 
-`IF ROBOT IS SLEEPING WAKUP IS CALLED`  			
+`IF ROBOT IS SLEEPING WAKUP IS CALLED`  	
 `if RobotIsSleeping:`  
 `sleepModeWakeUp()`  
 
