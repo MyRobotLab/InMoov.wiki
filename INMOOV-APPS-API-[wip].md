@@ -3,26 +3,26 @@ todo todo todo
 
 
 ***
-ACTION IF OPENCV DETECT A FACE
+**ACTION IF OPENCV DETECT A FACE**
 ***
 file : facedetected.event  
 Any code you want
 
 
 ***
-ACTION JUST BEFORE ROBOT GO TO SLEEP  
+**ACTION JUST BEFORE ROBOT GO TO SLEEP**  
 ***
 file : sleep_mode.event  
 Any code you want
 
 ***
-ACTION JUST AFTER ROBOT WAKE UP
+**ACTION JUST AFTER ROBOT WAKE UP**
 ***  
 file : wakup_mode.event  
 Any code you want
 
 ***
-NEOPIXEL ACTION 
+**NEOPIXEL ACTION**
 ***
 `PlayNeopixelAnimation("Animation Name", red, green, blue, speed)`  
 	
@@ -40,7 +40,7 @@ NEOPIXEL ACTION
 
 	
 ***
-VOCAL INTERRACTION  
+**VOCAL INTERRACTION** 
 ***
 **ear interpretation**  
 
