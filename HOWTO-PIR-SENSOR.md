@@ -2,6 +2,11 @@ Pir sensor is a device that detect human presence.
 A value is sent to arduino periodically.  
 Useful to wake up the robot or launch face detection/recognition. Or what you want.  
 
+**Summary** :  
+
+- ELECTRONIC  
+- SETUP  
+- UTILISATION  
 
 ***  
 ELECTRONIC  
