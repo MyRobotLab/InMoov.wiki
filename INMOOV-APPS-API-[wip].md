@@ -9,6 +9,12 @@ file : sleep_mode.event
 Any code you want
 
 ***
+ACTION JUST AFTER ROBOT WAKE UP
+***  
+file : wakup_mode.event  
+Any code you want
+
+***
 VOCAL INTERRACTION  
 ***
 **ear interpretation**  
