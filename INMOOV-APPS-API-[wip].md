@@ -1,6 +1,13 @@
 todo todo todo
 ...
 
+
+***
+ACTION JUST BEFORE ROBOT GO TO SLEEP  
+***
+file : sleep_mode.event  
+Any code you want
+
 ***
 VOCAL INTERRACTION  
 ***
