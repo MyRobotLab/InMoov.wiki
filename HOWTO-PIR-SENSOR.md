@@ -24,11 +24,7 @@ Open C_pir.config Inside services folder and setup like this :
 `;5 minutes after presence detected`  
 `HumanPresenceTimeout=300000`  
 
-To check if pir worky, launch the program and check values Inside the black box  
-
-
-
-You can use analog oscope from webgui too  
+To check if pir worky you can use multimeter between gnd and signal pin or use input oscope from webgui too  
 
 ![](http://www.myrobotlab.org/sites/default/files/users/user3images/virtual(2).png)  
 
