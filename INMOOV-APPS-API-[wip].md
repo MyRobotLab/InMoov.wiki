@@ -3,20 +3,20 @@ todo todo todo
 
 
 ***
-**ACTION IF OPENCV DETECT A FACE**
+**[event] ACTION IF OPENCV DETECT A FACE**
 ***
 file : facedetected.event  
 Any code you want
 
 
 ***
-**ACTION JUST BEFORE ROBOT GO TO SLEEP**  
+**[event] ACTION JUST BEFORE ROBOT GO TO SLEEP**  
 ***
 file : sleep_mode.event  
 Any code you want
 
 ***
-**ACTION JUST AFTER ROBOT WAKE UP**
+**[event] ACTION JUST AFTER ROBOT WAKE UP**
 ***  
 file : wakup_mode.event  
 Any code you want
