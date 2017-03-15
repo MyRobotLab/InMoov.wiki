@@ -32,7 +32,7 @@ To check if pir worky you can use multimeter between gnd and signal pin or use i
 UTILISATION  
 ***  
 
-By default "sleeping" action is sent after 5 minutes of humain inactivity  
+By default "sleeping" action is sent after 5 minutes of human inactivity  
 If the robot is sleeping and if human is detected, "wakeup" action is sent. 
 
 file C_pir.py :  
