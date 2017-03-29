@@ -2,7 +2,8 @@
 [WAITING STABLE RELEASE & OFFICIAL DOC]
 
 1/ Download & update  
-JAVA - https://www.java.com/fr/download/  
+JAVA - https://www.java.com/fr/download/manual.jsp  
+( if your computer is 64bit, please take 64bit version )
 CHROME - https://www.google.fr/chrome/browser/desktop/index.html ( set it default )  
 ARDUINO - https://www.arduino.cc/en/Main/Software  
 2/ Set the Port com of your Arduino(s) in device manager to 115200 BAUD.  
