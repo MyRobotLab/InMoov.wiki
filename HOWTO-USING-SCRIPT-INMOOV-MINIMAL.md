@@ -108,8 +108,8 @@ you can change servo pin : RollNeckPin
 
 There is some preprogrammed globalised vocal commands samples in this file :  
 
-https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_english.py    
-https://github.com/MyRobotLab/inmoov/blob/master/InmoovScript/inmoovVocal/ear.addCommand/minimal_french.py   
+https://github.com/MyRobotLab/inmoov/blob/master/Inmoov/inmoovVocal/ear.addCommand/minimal_english.py    
+https://github.com/MyRobotLab/inmoov/blob/master/Inmoov/inmoovVocal/ear.addCommand/minimal_french.py   
 ...  
 
 ***
