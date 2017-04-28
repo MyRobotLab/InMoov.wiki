@@ -13,6 +13,6 @@ ARDUINO - https://www.arduino.cc/en/Main/Software
 5/ Download myrobotlab.jar beta : http://mrl-bucket-01.s3.amazonaws.com/current/develop/myrobotlab.jar  
 6/ Click START_INMOOV.bat and wait a little  
 7/ Close MRL and put MRLcomm.ino in your arduino from C:\MRL\resource\Arduino\MRLComm  
-8/ You can setup your arduino port ,language,voice by editing inmoov.config in InmoovScript folder  
+8/ You can setup your arduino port ,language,voice by editing inmoov.config in Inmoov folder  
 And .config files in inmoovSkeleton folder . Next lesson  
 
