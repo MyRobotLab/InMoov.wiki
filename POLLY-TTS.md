@@ -1,3 +1,5 @@
+paid amazon tts service , free to try 1 year ( localy cached )  
+
 Get your keys here :  
 Create or use AWS account  
 https://aws.amazon.com/polly/details/
