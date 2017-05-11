@@ -5,4 +5,12 @@ https://aws.amazon.com/polly/details/
 Click to "identification security infomations"
 ![](http://myai.cloud/polly1.png)  
 
+Then create a new set of keys
 ![](http://myai.cloud/polly2.png) 
+
+You can now set 
+AWSAccessKeyId=XXX / AWSSecretKey=XXX/YYY
+
+Voices list : https://aws.amazon.com/polly/details/
+
+
