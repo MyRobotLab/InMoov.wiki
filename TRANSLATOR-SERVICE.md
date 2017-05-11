@@ -1,4 +1,3 @@
-[WIP] [WIP] [WIP]  
 You need a key to use this service  
 (Maybe some problems about using old keys)  
 Price is free for 2 000 000 characters / month  
