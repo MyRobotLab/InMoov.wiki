@@ -2,7 +2,7 @@ Get your keys here :
 Create or use AWS account  
 https://aws.amazon.com/polly/details/
 
-Click to "identification security infomations"
+Click to "identification security informations"
 ![](http://myai.cloud/polly1.png)  
 
 Then create a new set of keys
