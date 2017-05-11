@@ -1,4 +1,4 @@
-[WIP] [WIP] [WIP]
+[WIP] [WIP] [WIP]  
 You need a key to use this service  
 Price is free for 2 000 000 characters / month  
 This service is optimized with Polly as main synthesis engine
@@ -8,7 +8,7 @@ This service is optimized with Polly as main synthesis engine
 
 ![](http://www.myai.cloud/image5.png)
 
-3/ get the key
+3/ get the key and push it inside service_G_Translator.config : apikey=  
 
 ![](http://www.myai.cloud/image7.png)
 
