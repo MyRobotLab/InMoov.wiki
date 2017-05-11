@@ -1,4 +1,4 @@
-INMOOV FINGERSTARTER  
+[WIP] INMOOV FINGERSTARTER  
 
 ![](http://inmoov.fr/wp-content/uploads/2015/07/finger-starter-kit.jpg)  
 
