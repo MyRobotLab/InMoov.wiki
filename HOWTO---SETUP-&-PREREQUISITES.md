@@ -8,8 +8,8 @@ CHROME - https://www.google.fr/chrome/browser/desktop/index.html ( set it defaul
 ARDUINO - https://www.arduino.cc/en/Main/Software  
 2/ Set the Port com of your Arduino(s) in device manager to 115200 BAUD.  
 3/ Create a new folder [mrl] on root of your disk  
-5/ Download myrobotlab.jar beta : https://s3.amazonaws.com/mrl-bucket-02/current/develop/myrobotlab.jar  
-6/ Download the launcher : https://github.com/MyRobotLab/inmoov/blob/master/START_INMOOV.bat
+4/ Download myrobotlab.jar beta : https://s3.amazonaws.com/mrl-bucket-02/current/develop/myrobotlab.jar  
+5/ Download the launcher : https://github.com/MyRobotLab/inmoov/blob/master/START_INMOOV.bat  
 6/ Click START_INMOOV.bat and wait a little  
 7/ Close MRL and put MRLcomm.ino in your arduino from C:\MRL\resource\Arduino\MRLComm  
 8/ You can setup your arduino port ,language,voice by editing inmoov.config in InMoov/Config folder
