@@ -4,8 +4,9 @@
 
 1/ **Setup software** : https://github.com/MyRobotLab/inmoov/wiki/HOWTO---SETUP-&-PREREQUISITES  
 2/ **Configure the program and your arduino** :  
-Go Inside inmoovScript folder  
-Open Inmoov.config and setup your com port name Inside MyRightPort  
+Go Inside InMoov/Config folder  
+Open service_6_Arduino.config and setup your com port name Inside MyRightPort  
+Open _InMoov.config and set ScriptType=RightSide
 
 ![](http://www.myai.cloud/comport.jpg)  
 
