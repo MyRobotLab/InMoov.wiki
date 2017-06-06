@@ -12,6 +12,7 @@ ARDUINO - https://www.arduino.cc/en/Main/Software
 5/ Download the launcher : https://github.com/MyRobotLab/inmoov/blob/master/START_INMOOV.bat  
 6/ Click START_INMOOV.bat and wait a little  
 7/ Close MRL and put MRLcomm.ino in your arduino from C:\MRL\resource\Arduino\MRLComm  
+  
 8/ You can setup your language,voice by editing **inmoov.config** in **InMoov/Config** folder  
-8/ You can setup arduino port , by editing **service_6_Arduino.config**
+9/ You can setup arduino port , by editing **service_6_Arduino.config**
 
