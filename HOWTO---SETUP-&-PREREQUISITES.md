@@ -1,6 +1,14 @@
 [SETUP & PREREQUISITES]  
 [SOON STABLE RELEASE & OFFICIAL DOC]
 
+FIRST TIME INSTALLATION  
+UPDATE  
+
+***
+FIRST TIME INSTALLATION  
+
+***
+
 1/ Download & update  
 JAVA - https://www.java.com/fr/download/manual.jsp  
 ( if your computer is 64bit, please take 64bit version )  
@@ -16,3 +24,8 @@ ARDUINO - https://www.arduino.cc/en/Main/Software
 8/ You can setup your language,voice by editing **inmoov.config** in **InMoov/Config** folder  
 9/ You can setup arduino port , by editing **service_6_Arduino.config**
 
+  
+UPDATE 
+
+***
+Just replace the jar by a new one... Maybe the software will ask you to update mrlcomm
