@@ -24,7 +24,9 @@ ARDUINO - https://www.arduino.cc/en/Main/Software
 8/ You can setup your language,voice by editing **inmoov.config** in **InMoov/Config** folder  
 9/ You can setup arduino port , by editing **service_6_Arduino.config**
 
-  
+
+***
+ 
 UPDATE 
 
 ***
