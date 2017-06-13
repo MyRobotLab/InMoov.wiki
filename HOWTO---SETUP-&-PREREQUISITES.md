@@ -14,6 +14,7 @@ JAVA - https://www.java.com/fr/download/manual.jsp
 ( if your computer is 64bit, please take 64bit version )  
 CHROME - https://www.google.fr/chrome/browser/desktop/index.html ( set it default )  
 ARDUINO - https://www.arduino.cc/en/Main/Software  
+KINECT SDK ( if you have one , it is important you do it now ) - https://www.microsoft.com/en-us/download/details.aspx?id=40278  
 2/ Set the Port com of your Arduino(s) in device manager to 115200 BAUD.  
 3/ Create a new folder [mrl] on root of your disk  
 4/ Download myrobotlab.jar beta : https://s3.amazonaws.com/mrl-bucket-02/current/develop/myrobotlab.jar  
