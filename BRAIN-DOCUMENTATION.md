@@ -14,7 +14,7 @@
 
 **CHATBOT TIPS** 
 Aiml wilcards  
-`_ is a “1 or more” wildcard (like *)  `
+`_ is a “1 or more” wildcard (like *)`  
 `# is a “0 or more” wildcard (like ^)`  
 
 ![](https://cdn-images-1.medium.com/max/1600/1*IyTrxTy8fbyYlNpzTQ7-Og.png)
