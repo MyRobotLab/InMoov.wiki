@@ -32,4 +32,5 @@ KINECT SDK ( if you have one , it is important you do it now ) - https://www.mic
 UPDATE 
 
 ***
-Just replace the jar by a new one... Maybe the software will ask you to update mrlcomm
+Just replace the jar by a new one ( step 4 ) 
+Maybe the software will ask you to update mrlcomm
