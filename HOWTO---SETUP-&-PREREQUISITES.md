@@ -12,8 +12,8 @@
 1/ Download  
 _JAVA_ - https://www.java.com/fr/download/manual.jsp  
 ( if your computer is 64bit, please take 64bit version )  
-_CHROME _- https://www.google.fr/chrome/browser/desktop/index.html ( set it default )  
-_ARDUINO _- https://www.arduino.cc/en/Main/Software  
+_CHROME_- https://www.google.fr/chrome/browser/desktop/index.html ( set it default )  
+_ARDUINO_- https://www.arduino.cc/en/Main/Software  
 _KINECT SDK_ ( if you have one , it is important you do it now ) - https://www.microsoft.com/en-us/download/details.aspx?id=40278  
 2/ Set the Port com of your Arduino(s) in device manager to 115200 BAUD.  
 3/ Create a new folder [mrl] on root of your disk  
