@@ -5,7 +5,7 @@
 * ** UPDATE**  
 
 ***
-**FIRST TIME INSTALLATION ** 
+**FIRST TIME INSTALLATION** 
 
 ***
 
