@@ -9,7 +9,7 @@
 
 ***
 
-1/ Download & update  
+1/ Download  
 JAVA - https://www.java.com/fr/download/manual.jsp  
 ( if your computer is 64bit, please take 64bit version )  
 CHROME - https://www.google.fr/chrome/browser/desktop/index.html ( set it default )  
