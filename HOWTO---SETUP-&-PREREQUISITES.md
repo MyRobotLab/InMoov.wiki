@@ -1,8 +1,8 @@
 [SETUP & PREREQUISITES]  
 [SOON STABLE RELEASE & OFFICIAL DOC]
 
-*** FIRST TIME INSTALLATION  **
-*** UPDATE  **
+* **FIRST TIME INSTALLATION**  
+* ** UPDATE**  
 
 ***
 **FIRST TIME INSTALLATION ** 
@@ -29,7 +29,7 @@ KINECT SDK ( if you have one , it is important you do it now ) - https://www.mic
 
 ***
  
-**UPDATE **
+**UPDATE**  
 
 ***
 Just replace the jar by a new one ( step 4 ) 
