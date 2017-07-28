@@ -21,7 +21,7 @@ _KINECT SDK_ ( if you have one , it is important you do it now ) - https://www.m
 5/ Download the launcher : https://raw.githubusercontent.com/MyRobotLab/inmoov/develop/START_INMOOV.bat 
 ( linux : https://raw.githubusercontent.com/MyRobotLab/inmoov/develop/start_inmoov.sh )  
 ![](http://myai.cloud/pic/mrlsetup.png)  
-6/ Click START_INMOOV.bat and wait a little  
+6/ Click START_INMOOV.bat and wait until Inmoov said "Hello".  
 7/ Close MRL and put MRLcomm.ino in your arduino from C:\MRL\resource\Arduino\MRLComm  
   
 8/ You can setup your language,voice by editing **inmoov.config** in **InMoov/Config** folder  
