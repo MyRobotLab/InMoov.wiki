@@ -39,6 +39,7 @@ old nervo :
 
 neopixel:  
 ![neopixel arduino](http://www.myai.cloud/neopixel_arduino.jpg) 
+PLESE NOTE : WIRE CONNECTIONS NEED TO BE CROSSED RX>TX / TX>RX  
  
 2: Upload MRLcomm Inside the dedicated arduino  
 3: Activate Neopixel Inside services/neopixel.config like this  
