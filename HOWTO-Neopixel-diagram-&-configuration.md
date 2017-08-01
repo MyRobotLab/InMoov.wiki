@@ -27,6 +27,8 @@ Setup:
 - **Option 2 : Using RX/TX connection**  
 
 It is usefull if you don't have enough usb port  
+**PLESE NOTE : WIRE CONNECTIONS NEED TO BE CROSSED RX>TX / TX>RX**  
+
 
 1: you need to connect arduino slave to arduino master like this  
 new nervo :  
