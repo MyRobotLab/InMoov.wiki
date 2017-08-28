@@ -1,4 +1,5 @@
 *** Technical description ***  
+*** TODO NEED SOME UPDATES ***
 
 In the script all personnal parameters are stored into config files.  
 Personnal parameter is , exemple : servo map, arduino ports, language etc...  
