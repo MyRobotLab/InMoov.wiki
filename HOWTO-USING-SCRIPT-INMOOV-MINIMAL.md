@@ -112,13 +112,7 @@ https://github.com/MyRobotLab/inmoov/blob/master/Inmoov/inmoovVocal/ear.addComma
 https://github.com/MyRobotLab/inmoov/blob/master/Inmoov/inmoovVocal/ear.addCommand/minimal_french.py   
 ...  
 
-***
-**PROGRAMMING **  
-***
 
-Inside the file inmoovCustom.py you can add you own commands. In combination with other functionalities.
-TODO : API inmoov
- 
 
 
 
