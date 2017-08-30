@@ -57,7 +57,7 @@ This is some exemples:
 `pinky=180`  
 `wrist=180  `  
 
-### 2/ **I want to use torso on the left arduino + rollneck mod on the right arduino**  
+### 2/ **I want to use torso on the left arduino + right hand on the right arduino**  
 
 - file Inmoov.config  
 
