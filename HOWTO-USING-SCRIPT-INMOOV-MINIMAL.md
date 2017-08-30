@@ -9,7 +9,7 @@ Inmoov minimal is a modulable skeleton configuration, based on your current Inmo
 - SETUP  
 - CONFIGURATION  
 - VOCAL COMMANDS  
-- PROGRAMMING - TODO : API inmoov  
+
 
 ***
 **SETUP**
