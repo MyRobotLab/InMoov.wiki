@@ -34,7 +34,7 @@ This is some exemples:
 `[ARDUINO]`  
 `MyLeftPort=COM3`  
 
-- file inmoovSkeleton\leftHand.config  
+- file leftHand.config  
 
 `[MAIN]`  
 `isLeftHandActivated=1`  
@@ -67,7 +67,7 @@ This is some exemples:
 `MyLeftPort=COM3`  
 `MyRightPort=COM4` 
 
-- file inmoovSkeleton\torso.config  
+- file torso.config  
 you can chose "left" or "right" into TorsoConnectedToArduino parameter
 
 `[MAIN]`  
@@ -84,22 +84,7 @@ you can chose "left" or "right" into TorsoConnectedToArduino parameter
 `topStom=120`  
 `midStom=120`  
 
-- file inmoovSkeleton\rollNeck.config  
-you can chose "left" or "right" into RollNeckArduino parameter  
-you can change servo pin : RollNeckPin  
 
-`[MAIN]`  
-`isRollNeckActivated=1`  
-
-`[ARDUINO]`  
-`RollNeckArduino=right`  
-`RollNeckPin=12`  
-
-`[SERVO_MINIMUM_MAP_OUTPUT]`  
-`RollNeck=20`  
-
-`[SERVO_MAXIMUM_MAP_OUTPUT]`  
-`RollNeck=100`  
 
 ***
 **VOCAL COMMANDS**  
