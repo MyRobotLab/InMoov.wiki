@@ -1,4 +1,4 @@
-Tu use a neopixel you need a dedicated arduino. A small one , Arduino Nano or promini is enough.  
+To use a neopixel you need a dedicated arduino. A small one , Arduino Nano or promini is enough.  
 
 You have 2 options to connect this 3rd arduino , Using **RX/TX** ( master - slave arduino ) or **direct USB**
 
@@ -26,20 +26,20 @@ Setup:
 
 - **Option 2 : Using RX/TX connection**  
 
-It is usefull if you don't have enough usb port  
+It is usefull if you don't have enough usb ports  
 **PLESE NOTE : WIRE CONNECTIONS NEED TO BE CROSSED RX>TX / TX>RX**  
 
 
 1: you need to connect arduino slave to arduino master like this  
-new nervo :  
+new nervoboard :  
 ![neopixel arduino](http://www.myai.cloud/nervorxtx.jpg)  
 
-old nervo :  
+old nervoboard :  
 ![neopixel arduino](http://www.myai.cloud/oldnervo.jpg)  
 
 neopixel:  
 ![neopixel arduino](http://www.myai.cloud/neopixel_arduino.jpg) 
-PLESE NOTE : WIRE CONNECTIONS NEED TO BE CROSSED RX>TX / TX>RX  
+PLEASE NOTE : WIRE CONNECTIONS NEED TO BE CROSSED RX>TX / TX>RX  
  
 2: Upload MRLcomm Inside the dedicated arduino  
 3: Activate Neopixel Inside services/neopixel.config like this  
