@@ -1,10 +1,10 @@
 *** Technical description ***  
 *** TODO NEED SOME UPDATES ***
 
-In the script all personnal parameters are stored into config files.  
-Personnal parameter is , exemple : servo map, arduino ports, language etc...  
+In the script all personal parameters are stored into config files.  
+Personal parameter is , example : servo map, arduino ports, language etc...  
 At first start, config files have a .default extension and are renamed to .config, only if a .config doesn't exist.  
-It is usefull to easy update the whole script anytime, without lost personnal parameters.  
+It is useful to easy update the whole script anytime, without lost personal parameters.  
 
 ;----------------------------- MAIN CONFIGURATION ----------------------------------------  
 Inside main folder  
@@ -12,14 +12,14 @@ Inside main folder
 **ScriptType** > Arduino configuration  
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side  
 ; LeftSide: connect one arduino ( called left) to use head / inmoov left side  
-; NoArduino: vocal Only, usefull to test chatbot 
+; NoArduino: vocal Only, useful to test chatbot 
 ; Full: Both side arduinos connected  
 
 **MyvoiceTTS** > text to speech engine  
 MarySpeech or NaturalReaderSpeech  
 
 **MyvoiceType** > Name of the tts voice  
-; Voices are automatic donwloaded  
+; Voices are automatic downloaded  
 ; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support  
 ; NaturalReaderSpeech voices : https://www.naturalreaders.com/voicelist.html  
 
@@ -35,7 +35,7 @@ True / False
 
 [VOCAL]  
 **EarInterpretEngine**=ear.AddCommand   
-;ear.addCommand : it's is hardcoded text, very simple to use and script  
+;ear.addCommand : it is hardcoded text, very simple to use and script  
 ;chatbot : Very powefull AIML engine  
 
 **EarEngine** >  WebkitSpeechRecognition or Sphinx  
@@ -77,7 +77,7 @@ COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
 **pin** > On witch pin neopixel is connected ?  
 
 **NervoBoardRelay.config** :  
-Usefull to control power of your nervoboard with relay
+Useful to control power of your nervoboard with relay
 
 **PIR.config** :  
 Human presence detector  
@@ -94,17 +94,17 @@ Human presence detector
 `HumanPresenceTimeout=300000`  
 
 ;----------------------------- INMOOV LIFE and AUTOMATION ----------------------------------------    
-Inside InmoovLife folder ( wip )  
+Inside InmoovLife folder --> wip (work in progress)  
 
 [**AUTOLISTEN**] > auto restart chrome red button  
 Activated  
 True/False  
 TimerValue=15000  
 
-[**HEALTHCHECK**]  > wip robot heatlh check  
+[**HEALTHCHECK**]  > wip robot health check  
 Activated=True  
 TimerValue=60000  
 
-[**MOVEHEADRANDOM**] > ramdom move the head while speaking  
+[**MOVEHEADRANDOM**] > random move the head while speaking  
 RobotCanMoveHeadWhileSpeaking=True
 
