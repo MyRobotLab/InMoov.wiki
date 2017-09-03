@@ -8,6 +8,7 @@ It is useful to easily update the whole script anytime, without losing personal 
 
 ;----------------------------- MAIN CONFIGURATION ----------------------------------------  
 Inside main folder (myrobotlab\inmoov\config\_inmoov.config) 
+
 **Main**  > Arduino configuration  
 ScriptType=Virtual 
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side  
@@ -47,6 +48,7 @@ MyvoiceType=cmu-bdl-hsmm
 ; Voices are automatic donwloaded
 ; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support
 ; amazon polly :  https://github.com/MyRobotLab/inmoov/wiki/POLLY-TTS
+
 
 AWSAccessKeyId=XXX
 AWSSecretKey=XXX/YYY
