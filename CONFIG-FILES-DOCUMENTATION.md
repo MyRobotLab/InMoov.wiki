@@ -2,9 +2,9 @@
 *** TODO NEED SOME UPDATES ***
 
 In the script all personal parameters are stored into config files.  
-Personal parameter is , example : servo map, arduino ports, language etc...  
-At first start, config files have a .default extension and are renamed to .config, only if a .config doesn't exist.  
-It is useful to easy update the whole script anytime, without lost personal parameters.  
+Personal parameters are for example : servo map, arduino ports, language etc...  
+On first start, config files have a .default extension and are renamed to .config, only if a .config file does not exist.  
+It is useful to easily update the whole script anytime, without losing personal parameters.  
 
 ;----------------------------- MAIN CONFIGURATION ----------------------------------------  
 Inside main folder  
@@ -35,8 +35,8 @@ True / False
 
 [VOCAL]  
 **EarInterpretEngine**=ear.AddCommand   
-;ear.addCommand : it is hardcoded text, very simple to use and script  
-;chatbot : Very powefull AIML engine  
+;ear.addCommand : it is hard coded text, very simple to use and script  
+;chatbot : Very powerful AIML engine  
 
 **EarEngine** >  WebkitSpeechRecognition or Sphinx  
 **IsMute** ( don’t speak about robot startup routine )  
@@ -47,7 +47,7 @@ True / False
 True / False  
 **IuseLinux** >  some tweaks if you use linux based system or mac  
 True / False  
-**LaunchSwingGui** > chose if SwingGui open up, you can disable it to speedup, maybe ?  
+**LaunchSwingGui** > chose if SwingGui opens up, you can disable it to speedup, maybe ?  
 True / False  
 
 ;----------------------------- SKELETON CONFIGURATION ----------------------------------------  
@@ -55,9 +55,9 @@ Inside inmoovSkeleton folder
 
 **[SERVO_MINIMUM_MAP_OUTPUT]** > your servos minimal limits    
 **[SERVO_MAXIMUM_MAP_OUTPUT]** > your servos maximal limits  
-**[SERVO_REST_POSITION]** > the position your want the servo take when you call a servo.rest()  
-**[MOUTHCONTROL]** > activate a software jaw moving while robot speaking  
-**[AUDIOSIGNALPROCESSING]** > realtime jaw moving based on signal audio  
+**[SERVO_REST_POSITION]** > the position your want the servo to move to when you call a servo.rest()  
+**[MOUTHCONTROL]** > activate a software jaw movement while robot speaking  
+**[AUDIOSIGNALPROCESSING]** > realtime jaw movement based on signal audio  
 **[SERVO_INVERTED]** > you can invert a servo here  
 **[MINIMUM_MAP_INPUT]** > used to tweak the map calculation  
 **[MAX_VELOCITY]** > The maximum speed your servo can move without breaking anything
@@ -70,24 +70,24 @@ Inside services folder
 
 **isNeopixelActivated** > functionality activation  
 True/False  
-**NeopixelMaster** > On witch arduino RX/TX is connected ?    
+**NeopixelMaster** > On which arduino RX/TX the neopixel is connected ?    
 left/right  
-**NeopixelMasterPort** > On witch port RX/TX is connected ? 
+**NeopixelMasterPort** > On which RX/TX port the neopixel is connected ? 
 COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
-**pin** > On witch pin neopixel is connected ?  
+**pin** > On which pin the neopixel is connected ?  
 
 **NervoBoardRelay.config** :  
-Useful to control power of your nervoboard with relay
+Useful to control the power of your nervoboard with a relay
 
 **PIR.config** :  
 Human presence detector  
 `[MAIN]`  
 `isPirActivated=True`  
 
-`;witch arduino control pir :` 
-`PirControlerArduino=right`  
+`;which arduino controls the pir :` 
+`PirControllerArduino=right`  
 `PirPin=23`  
-`PlayCurstomSoundIfDetection=True`  
+`PlayCustomSoundIfDetection=True`  
 
 `[TWEAK]`  
 `;5 minutes after presence detected`  
