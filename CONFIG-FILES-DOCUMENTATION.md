@@ -7,48 +7,74 @@ On first start, config files have a .default extension and are renamed to .confi
 It is useful to easily update the whole script anytime, without losing personal parameters.  
 
 ;----------------------------- MAIN CONFIGURATION ----------------------------------------  
-Inside main folder  
-
-**ScriptType** > Arduino configuration  
+Inside main folder (myrobotlab\inmoov\config\_inmoov.config) 
+**Main**  > Arduino configuration  
+ScriptType=Virtual 
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side  
 ; LeftSide: connect one arduino ( called left) to use head / inmoov left side  
+; setup your com ports inside service_6_Arduino.config
 ; NoArduino: vocal Only, useful to test chatbot 
 ; Full: Both side arduinos connected  
+; Virtual: virtual arduino and inmoov !
+debug=False
 
-**MyvoiceTTS** > text to speech engine  
-MarySpeech or NaturalReaderSpeech  
-
-**MyvoiceType** > Name of the tts voice  
-; Voices are automatic downloaded  
-; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support  
-; NaturalReaderSpeech voices : https://www.naturalreaders.com/voicelist.html  
-
-**MyLanguage**> Language of ear,mouth and chatbot folder  
-; en,fr,de,it  
-
+;-----------------------Arduino Com port setup--------------------------------
+inside service_6_Arduino.config
 [**ARDUINO**]  
 MyRightPort=COMX  
 MyLeftPort=COMX  
 
 **ForceArduinoIsConnected** >  bypass arduino verification   
-True / False  
+True / False 
+;------------------------------------------------------------------------------
 
-[VOCAL]  
-**EarInterpretEngine**=ear.AddCommand   
-;ear.addCommand : it is hard coded text, very simple to use and script  
-;chatbot : Very powerful AIML engine  
 
-**EarEngine** >  WebkitSpeechRecognition or Sphinx  
+**VIRTUAL_INMOOV** >Virtual inmoov to test scripts and if no inmoov is present
+virtualInmoovAlwaysActivated=False
+;use real arduino + virtual inmoov
+
+**TTS** > Language of ear,mouth and chatbot folder  
+MyLanguage=en
+; en,fr,es,de,nl,ru
+
+**MyvoiceTTS** > text to speech engine  
+MyvoiceTTS=MarySpeech
+; you can use MarySpeech,Polly,VoiceRss 
+
+
+**MyvoiceType** > Name of the tts voice  
+MyvoiceType=cmu-bdl-hsmm
+; Voices are automatic donwloaded
+; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support
+; amazon polly :  https://github.com/MyRobotLab/inmoov/wiki/POLLY-TTS
+
+AWSAccessKeyId=XXX
+AWSSecretKey=XXX/YYY
+
+; voiceRss use language only cant change the voice
+VoiceRssApi=XXX
+
+ 
+
+[VOCAL]
 **IsMute** ( don’t speak about robot startup routine )  
-True / False  
+IsMute=False
+True / False  ;talk about starting actions
+
+
+
 **LoadingPicture** >   myrobotlab logo at startup   
 True / False  
 **StartupSound** >  custom sound at startup  
 True / False  
-**IuseLinux** >  some tweaks if you use linux based system or mac  
+**IuseLinux** >  some things dont work on mac and linux like marytts voice automatic download
 True / False  
-**LaunchSwingGui** > chose if SwingGui opens up, you can disable it to speedup, maybe ?  
+**LaunchSwingGui** > chose if SwingGui opens up, you can disable it to speedup the system ?  
 True / False  
+**BetaVersion**  > ;develop branch updates
+betaversion = True
+True / False
+
 
 ;----------------------------- SKELETON CONFIGURATION ----------------------------------------  
 Inside inmoovSkeleton folder  
