@@ -6,11 +6,15 @@
 2/ **Configure the program and your arduino** :  
 Go Inside InMoov/Config folder  
 Open service_6_Arduino.config and setup your com port name Inside MyRightPort  
-Open _InMoov.config and set ScriptType=RightSide
+Open **_InMoov.config** and set ScriptType=**RightSide**
 
 ![](http://www.myai.cloud/comport.jpg)  
 
-### OPTIONAL
+Open  **skeleton_rightArm.config** and activate right arm  
+
+![](http://www.myai.cloud/pic/finger.png)  
+
+### OPTIONAL  
 
 3/ **Change Language** 
 Exemple, if you want a french version setup options like this  
