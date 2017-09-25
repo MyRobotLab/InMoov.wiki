@@ -4,13 +4,13 @@
 
 1/ **Setup software** : https://github.com/MyRobotLab/inmoov/wiki/HOWTO---SETUP-&-PREREQUISITES  
 2/ **Configure the program and your arduino** :  
-Go Inside InMoov/Config folder  
-Open service_6_Arduino.config and setup your com port name Inside MyRightPort  
-Open **_InMoov.config** and set ScriptType=**RightSide**
+Go Inside InMoov/Config folder:  
+- Open **_InMoov.config** and set ScriptType=**RightSide**  
+- Then, open service_6_Arduino.config and setup your com port name Inside MyRightPort  
 
 ![](http://www.myai.cloud/comport.jpg)  
 
-Open  **skeleton_rightArm.config** and activate right arm  
+- Then, open  **skeleton_rightArm.config** and activate right arm  
 
 ![](http://www.myai.cloud/pic/finger.png)  
 
