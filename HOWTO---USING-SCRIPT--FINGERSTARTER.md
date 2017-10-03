@@ -18,7 +18,16 @@ Go Inside InMoov/Config folder:
 
 3/ **Change Language** 
 Exemple, if you want a french version setup options like this  
-`MyLanguage=fr  `  
+
+
+`MyvoiceTTS=MicrosoftLocalTTS` 
+`MyLanguage=fr  `   
+`MyvoiceType=0 ` 
+
+or for using MarySpeech  
+
+`MyvoiceTTS=MarySpeech  ` 
+`MyLanguage=fr  `   
 `MyvoiceType=upmc-pierre-hsmm ` 
 
 4/ You can play with **Inmoov.py** to change what the robot ear and say about actions  
