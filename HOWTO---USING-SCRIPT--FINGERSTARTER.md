@@ -20,13 +20,13 @@ Go Inside InMoov/Config folder:
 Exemple, if you want a french version setup options like this  
 
 
-`MyvoiceTTS=MicrosoftLocalTTS` 
+`MyvoiceTTS=MicrosoftLocalTTS`  
 `MyLanguage=fr  `   
 `MyvoiceType=0 ` 
 
 or for using MarySpeech  
 
-`MyvoiceTTS=MarySpeech  ` 
+`MyvoiceTTS=MarySpeech  `  
 `MyLanguage=fr  `   
 `MyvoiceType=upmc-pierre-hsmm ` 
 
