@@ -103,6 +103,19 @@ Exemple : **skeleton_head.config.default**
 
 
 # SERVICES CONFIGURATION  
+
+## **Ear.config** :  
+ 
+[MAIN]  
+`EarEngine=WebkitSpeechRecognition`  
+;WebkitSpeechRecognition ; http://myrobotlab.org/service/AndroidSpeechRecognition  
+;Sphinx : http://myrobotlab.org/service/AndroidSpeechRecognition  
+;AndroidSpeechRecognition : http://myrobotlab.org/service/AndroidSpeechRecognition  
+`setContinuous=False` : False is immediate processing  
+`setAutoListen=1` : auto rearm microphone  
+`ForceMicroOnIfSleeping=1`  
+`MagicCommandToWakeUp=wake up`  
+
   
 ## **NeoPixel.config** :  
 
