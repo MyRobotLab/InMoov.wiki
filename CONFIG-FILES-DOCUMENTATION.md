@@ -59,7 +59,8 @@ True / False
 betaversion = True
 True / False
 
-;-----------------------Arduino Com port setup--------------------------------
+* # Arduino Com port setup  
+
 inside service_6_Arduino.config
 [**ARDUINO**]  
 `MyRightPort=COMX`  
@@ -70,7 +71,7 @@ True / False
 ;------------------------------------------------------------------------------
 
 
-;----------------------------- SKELETON CONFIGURATION ----------------------------------------  
+* # SKELETON CONFIGURATION  
   
 **[SERVO_MINIMUM_MAP_OUTPUT]** > your servos minimal limits    
 **[SERVO_MAXIMUM_MAP_OUTPUT]** > your servos maximal limits  
@@ -82,7 +83,7 @@ True / False
 **[MAX_VELOCITY]** > The maximum speed your servo can move without breaking anything
 **[SERVO_PIN]** > force a non standard Inmoov pin  
 
-* SERVICES CONFIGURATION
+* # SERVICES CONFIGURATION  
   
 ## **NeoPixel.config** :  
 
