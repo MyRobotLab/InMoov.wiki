@@ -83,7 +83,7 @@ True / False
 
 ;----------------------------- SERVICES CONFIGURATION ----------------------------------------  
   
-**NeoPixel.config** :  
+**# NeoPixel.config** :  
 
 **isNeopixelActivated** > functionality activation  
 True/False  
@@ -93,10 +93,10 @@ left/right
 COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
 **pin** > On which pin the neopixel is connected ?  
 
-**NervoBoardRelay.config** :  
+**# NervoBoardRelay.config** :  
 Useful to control the power of your nervoboard with a relay
 
-**PIR.config** :  
+**# PIR.config** :  
 Human presence detector  
 [MAIN]  
 `isPirActivated=True`  
@@ -109,7 +109,7 @@ Human presence detector
 ;5 minutes after presence detected  
 `HumanPresenceTimeout=300000`   
 
-**OpenCv.config** :  
+**# OpenCv.config** :  
  
 [MAIN]  
 `isOpenCvActivated=False`  
