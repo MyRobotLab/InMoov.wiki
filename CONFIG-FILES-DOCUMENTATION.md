@@ -120,7 +120,7 @@ Exemple : **skeleton_head.config.default**
 `MagicCommandToWakeUp=wake up`  
 
   
-## **NeoPixel.config** :  
+## **NeoPixel.config** :  http://myrobotlab.org/service/NeoPixel  
 
 `isNeopixelActivated` > functionality activation  
 True/False  
@@ -130,13 +130,11 @@ left/right
 COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
 `pin` > On which pin the neopixel is connected ?  
 
-## **Chatbot.config** :  
+## **Chatbot.config** :  http://myrobotlab.org/service/ProgramAB  
 
 `isChatbotActivated=True` > Activated by default
 
-## **ultraSonicSensor.config** :  
-
-http://myrobotlab.org/service/UltrasonicSensor
+## **ultraSonicSensor.config** : http://myrobotlab.org/service/UltrasonicSensor  
 
 [MAIN]  
 `ultraSonicSensorActivated=False`  
@@ -144,11 +142,11 @@ http://myrobotlab.org/service/UltrasonicSensor
 trigPin=29  
 echoPin=33  
 
-## **NervoBoardRelay.config** :  
+## **NervoBoardRelay.config** :  http://myrobotlab.org/service/Relay  
 Useful to control the power of your nervoboard with a relay
 
-## **PIR.config** :  
-Human presence detector ( https://github.com/MyRobotLab/inmoov/wiki/HOWTO-PIR-SENSOR )   
+## **PIR.config** :  https://github.com/MyRobotLab/inmoov/wiki/HOWTO-PIR-SENSOR  
+Human presence detector  
 [MAIN]  
 `isPirActivated=True`  
 
@@ -160,7 +158,7 @@ Human presence detector ( https://github.com/MyRobotLab/inmoov/wiki/HOWTO-PIR-SE
 ;5 minutes after presence detected  
 `HumanPresenceTimeout=300000`   
 
-## **OpenCv.config** :  
+## **OpenCv.config** :  http://myrobotlab.org/service/OpenCV  
  
 [MAIN]  
 `isOpenCvActivated=False`  
