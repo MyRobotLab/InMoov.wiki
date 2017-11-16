@@ -9,62 +9,43 @@ It is useful to easily update the whole script anytime, without losing personal 
 ;----------------------------- MAIN CONFIGURATION ----------------------------------------  
 Inside main folder (myrobotlab\inmoov\config\_inmoov.config) 
 
-**Main**  > Arduino configuration  
+**Main**  > Hardware mode ( setup your com ports inside service_6_Arduino.config )
 ScriptType=Virtual 
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side  
 ; LeftSide: connect one arduino ( called left) to use head / inmoov left side  
-; setup your com ports inside service_6_Arduino.config
 ; NoArduino: vocal Only, useful to test chatbot 
 ; Full: Both side arduinos connected  
 ; Virtual: virtual arduino and inmoov !
-debug=False
-
-;-----------------------Arduino Com port setup--------------------------------
-inside service_6_Arduino.config
-[**ARDUINO**]  
-MyRightPort=COMX  
-MyLeftPort=COMX  
-
-**ForceArduinoIsConnected** >  bypass arduino verification   
-True / False 
-;------------------------------------------------------------------------------
-
-
-**VIRTUAL_INMOOV** >Virtual inmoov to test scripts and if no inmoov is present
-virtualInmoovAlwaysActivated=False
-;use real arduino + virtual inmoov
 
 **TTS** > Language of ear,mouth and chatbot folder  
 MyLanguage=en
-; en,fr,es,de,nl,ru
+; en,fr,es,de,nl,ru,hi
 
 **MyvoiceTTS** > text to speech engine  
 MyvoiceTTS=MarySpeech
-; you can use MarySpeech,Polly,VoiceRss 
-
+; you can use MarySpeech,Polly,VoiceRss,LocalSpeech,IndianTts
 
 **MyvoiceType** > Name of the tts voice  
 MyvoiceType=cmu-bdl-hsmm
 ; Voices are automatic donwloaded
 ; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support
 ; amazon polly :  https://github.com/MyRobotLab/inmoov/wiki/POLLY-TTS
-
-
 AWSAccessKeyId=XXX
 AWSSecretKey=XXX/YYY
-
 ; voiceRss use language only cant change the voice
 VoiceRssApi=XXX
-
- 
+; LocalSpeech : use local windows voices ( 0,1,2 etc ) print mount.getVoices()
+; LocalSpeech : use local macOs say command
+; IndianTts
+IndianTtsApi=
+IndianTtsUserId= 
 
 [VOCAL]
 **IsMute** ( don’t speak about robot startup routine )  
 IsMute=False
 True / False  ;talk about starting actions
 
-
-
+[GENERAL]
 **LoadingPicture** >   myrobotlab logo at startup   
 True / False  
 **StartupSound** >  custom sound at startup  
@@ -76,6 +57,16 @@ True / False
 **BetaVersion**  > ;develop branch updates
 betaversion = True
 True / False
+
+;-----------------------Arduino Com port setup--------------------------------
+inside service_6_Arduino.config
+[**ARDUINO**]  
+MyRightPort=COMX  
+MyLeftPort=COMX  
+
+**ForceArduinoIsConnected** >  bypass arduino verification   
+True / False 
+;------------------------------------------------------------------------------
 
 
 ;----------------------------- SKELETON CONFIGURATION ----------------------------------------  
@@ -123,11 +114,6 @@ Human presence detector
 
 ;----------------------------- INMOOV LIFE and AUTOMATION ----------------------------------------    
 Inside InmoovLife folder --> wip (work in progress)  
-
-[**AUTOLISTEN**] > auto restart chrome red button  
-Activated  
-True/False  
-TimerValue=15000  
 
 [**HEALTHCHECK**]  > wip robot health check  
 Activated=True  
