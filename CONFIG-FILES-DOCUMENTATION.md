@@ -10,7 +10,7 @@ It is useful to easily update the whole script anytime, without losing personal 
 Inside main folder (myrobotlab\inmoov\config\_inmoov.config) 
 
 **Main**  > Hardware mode ( setup your com ports inside service_6_Arduino.config )
-ScriptType=Virtual 
+`ScriptType=Virtual `  
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side  
 ; LeftSide: connect one arduino ( called left) to use head / inmoov left side  
 ; NoArduino: vocal Only, useful to test chatbot 
@@ -18,34 +18,34 @@ ScriptType=Virtual
 ; Virtual: virtual arduino and inmoov !
 
 **TTS** > Language of ear,mouth and chatbot folder  
-MyLanguage=en
+`MyLanguage=en`  
 ; en,fr,es,de,nl,ru,hi
 
 **MyvoiceTTS** > text to speech engine  
-MyvoiceTTS=MarySpeech
+`MyvoiceTTS=MarySpeech`  
 ; you can use MarySpeech,Polly,VoiceRss,LocalSpeech,IndianTts
 
 **MyvoiceType** > Name of the tts voice  
-MyvoiceType=cmu-bdl-hsmm
+`MyvoiceType=cmu-bdl-hsmm`  
 ; Voices are automatic donwloaded
 ; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support
 ; amazon polly :  https://github.com/MyRobotLab/inmoov/wiki/POLLY-TTS
-AWSAccessKeyId=XXX
-AWSSecretKey=XXX/YYY
+`AWSAccessKeyId=XXX`  
+`AWSSecretKey=XXX/YYY`  
 ; voiceRss use language only cant change the voice
 VoiceRssApi=XXX
 ; LocalSpeech : use local windows voices ( 0,1,2 etc ) print mount.getVoices()
 ; LocalSpeech : use local macOs say command
 ; IndianTts
-IndianTtsApi=
-IndianTtsUserId= 
-
-[VOCAL]
+`IndianTtsApi=`  
+`IndianTtsUserId= `  
+  
+[VOCAL]  
 **IsMute** ( don’t speak about robot startup routine )  
-IsMute=False
+`IsMute=False`  
 True / False  ;talk about starting actions
 
-[GENERAL]
+[GENERAL]  
 **LoadingPicture** >   myrobotlab logo at startup   
 True / False  
 **StartupSound** >  custom sound at startup  
@@ -61,8 +61,8 @@ True / False
 ;-----------------------Arduino Com port setup--------------------------------
 inside service_6_Arduino.config
 [**ARDUINO**]  
-MyRightPort=COMX  
-MyLeftPort=COMX  
+`MyRightPort=COMX`  
+`MyLeftPort=COMX`  
 
 **ForceArduinoIsConnected** >  bypass arduino verification   
 True / False 
