@@ -112,7 +112,7 @@ COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
 Useful to control the power of your nervoboard with a relay
 
 ## **PIR.config** :  
-Human presence detector  
+Human presence detector ( https://github.com/MyRobotLab/inmoov/wiki/HOWTO-PIR-SENSOR )   
 [MAIN]  
 `isPirActivated=True`  
 
