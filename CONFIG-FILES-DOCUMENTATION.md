@@ -70,8 +70,7 @@ True / False
 
 
 ;----------------------------- SKELETON CONFIGURATION ----------------------------------------  
-Inside inmoovSkeleton folder  
-
+  
 **[SERVO_MINIMUM_MAP_OUTPUT]** > your servos minimal limits    
 **[SERVO_MAXIMUM_MAP_OUTPUT]** > your servos maximal limits  
 **[SERVO_REST_POSITION]** > the position your want the servo to move to when you call a servo.rest()  
@@ -83,8 +82,7 @@ Inside inmoovSkeleton folder
 **[SERVO_PIN]** > force a non standard Inmoov pin  
 
 ;----------------------------- SERVICES CONFIGURATION ----------------------------------------  
-Inside services folder  
-
+  
 **NeoPixel.config** :  
 
 **isNeopixelActivated** > functionality activation  
@@ -100,17 +98,23 @@ Useful to control the power of your nervoboard with a relay
 
 **PIR.config** :  
 Human presence detector  
-`[MAIN]`  
+[MAIN]  
 `isPirActivated=True`  
 
-`;which arduino controls the pir :` 
+;which arduino controls the pir :  
 `PirControllerArduino=right`  
 `PirPin=23`  
-`PlayCustomSoundIfDetection=True`  
 
-`[TWEAK]`  
-`;5 minutes after presence detected`  
-`HumanPresenceTimeout=300000`  
+[TWEAK]  
+;5 minutes after presence detected  
+`HumanPresenceTimeout=300000`   
+
+**OpenCv.config** :  
+ 
+[MAIN]  
+`isOpenCvActivated=False`  
+`faceRecognizerActivated=True`  
+;Activate faceRecognizer filter if tracking activated ...
 
 ;----------------------------- INMOOV LIFE and AUTOMATION ----------------------------------------    
 Inside InmoovLife folder --> wip (work in progress)  
