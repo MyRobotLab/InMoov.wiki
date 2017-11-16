@@ -62,15 +62,12 @@ True / False
 ***
 
 
-# Arduino Com port setup  
-
+# ARDUINO CONFIGURATION  
+  
 inside service_6_Arduino.config
 [**ARDUINO**]  
 `MyRightPort=COMX`  
 `MyLeftPort=COMX`  
-
-**ForceArduinoIsConnected** >  bypass arduino verification   
-True / False  
 
 
 ***
