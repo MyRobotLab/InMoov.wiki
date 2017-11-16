@@ -65,7 +65,7 @@ inside service_6_Arduino.config
 `MyLeftPort=COMX`  
 
 **ForceArduinoIsConnected** >  bypass arduino verification   
-True / False 
+True / False  
 ;------------------------------------------------------------------------------
 
 
