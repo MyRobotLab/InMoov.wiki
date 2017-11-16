@@ -6,9 +6,9 @@ It is useful to easily update the whole script anytime, without losing personal 
 
 # MAIN CONFIGURATION
 
-Inside main folder (myrobotlab\inmoov\config\_inmoov.config) 
+Inside main folder (myrobotlab\inmoov\config\**_inmoov.config**) 
 
-**Main**  > Hardware mode ( setup your com ports inside service_6_Arduino.config )
+**Main**  > Hardware mode ( setup your com ports inside **service_6_Arduino.config**)
 `ScriptType=Virtual `  
 ; RightSide: Also called FINGERSTARTER : connect one arduino ( called right ) to use FingerStarter + inmoov right side  
 ; LeftSide: connect one arduino ( called left) to use head / inmoov left side  
@@ -62,7 +62,7 @@ True / False
 
 # ARDUINO CONFIGURATION  
   
-inside service_6_Arduino.config
+inside **service_6_Arduino.config**
 [**ARDUINO**]  
 `MyRightPort=COMX`  
 `MyLeftPort=COMX`  
@@ -72,6 +72,9 @@ inside service_6_Arduino.config
 
 
 # SKELETON CONFIGURATION  
+
+You can setup each skeleton parts from corresponding skeleton .config file.  
+Exemple : **skeleton_head.config.default**
   
 `[SERVO_MINIMUM_MAP_OUTPUT]` > your servos minimal limits    
 `[SERVO_MAXIMUM_MAP_OUTPUT]` > your servos maximal limits  
@@ -82,6 +85,8 @@ inside service_6_Arduino.config
 `[MINIMUM_MAP_INPUT]` > used to tweak the map calculation  
 `[MAX_VELOCITY]` > The maximum speed your servo can move without breaking anything
 `[SERVO_PIN]` > force a non standard Inmoov pin  
+
+
 
 
 ***
@@ -119,9 +124,27 @@ Human presence detector
  
 [MAIN]  
 `isOpenCvActivated=False`  
-`faceRecognizerActivated=True`  
-;Activate faceRecognizer filter if tracking activated ...
+`faceRecognizerActivated=True`  > Activate faceRecognizer filter at same time if tracking launched ...  
 
+`CameraIndex=0` > your caméra index  
+`DisplayRender=SarxosFrameGrabber`  > use SarxosFrameGrabber / default etc ...  
+`streamerEnabled=False` > disable Stream, can save some CPU  
+
+[TRACKING]  
+Setup here your PID values
+
+`eyeXPidKp=20.0`  
+`eyeXPidKi=5.0`  
+`eyeXPidKd=0.1`  
+`eyeYPidKp=20.0`  
+`eyeYPidKi=5.0`  
+`eyeYPidKd=0.1`  
+`rotheadPidKp=12.0`  
+`rotheadPidKi=5.0`  
+`rotheadPidKd=0.1`  
+`neckPidKp=12.0`  
+`neckPidKi=5.0`  
+`neckPidKd=0.1`  
 
 ***
 
