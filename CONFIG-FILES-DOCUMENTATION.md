@@ -6,7 +6,7 @@ Personal parameters are for example : servo map, arduino ports, language etc...
 On first start, config files have a .default extension and are renamed to .config, only if a .config file does not exist.  
 It is useful to easily update the whole script anytime, without losing personal parameters.  
 
-* # MAIN CONFIGURATION
+# MAIN CONFIGURATION
 
 Inside main folder (myrobotlab\inmoov\config\_inmoov.config) 
 
