@@ -47,16 +47,15 @@ VoiceRssApi=XXX
 True / False  ;talk about starting actions
 
 [GENERAL]  
-**LoadingPicture** >   myrobotlab logo at startup   
+`LoadingPicture` >   myrobotlab logo at startup   
 True / False  
-**StartupSound** >  custom sound at startup  
+`StartupSound` >  custom sound at startup  
 True / False  
-**IuseLinux** >  some things dont work on mac and linux like marytts voice automatic download
+`IuseLinux` >  some things dont work on mac and linux like marytts voice automatic download
 True / False  
-**LaunchSwingGui** > chose if SwingGui opens up, you can disable it to speedup the system ?  
+`LaunchSwingGui` > chose if SwingGui opens up, you can disable it to speedup the system ?  
 True / False  
-**BetaVersion**  > ;develop branch updates
-betaversion = True
+`BetaVersion`  > ;develop branch updates
 True / False
 
 
@@ -79,15 +78,15 @@ True / False
 
 # SKELETON CONFIGURATION  
   
-**[SERVO_MINIMUM_MAP_OUTPUT]** > your servos minimal limits    
-**[SERVO_MAXIMUM_MAP_OUTPUT]** > your servos maximal limits  
-**[SERVO_REST_POSITION]** > the position your want the servo to move to when you call a servo.rest()  
-**[MOUTHCONTROL]** > activate a software jaw movement while robot speaking  
-**[AUDIOSIGNALPROCESSING]** > realtime jaw movement based on signal audio  
-**[SERVO_INVERTED]** > you can invert a servo here  
-**[MINIMUM_MAP_INPUT]** > used to tweak the map calculation  
-**[MAX_VELOCITY]** > The maximum speed your servo can move without breaking anything
-**[SERVO_PIN]** > force a non standard Inmoov pin  
+`**[SERVO_MINIMUM_MAP_OUTPUT]**` > your servos minimal limits    
+`**[SERVO_MAXIMUM_MAP_OUTPUT]**` > your servos maximal limits  
+`**[SERVO_REST_POSITION]**` > the position your want the servo to move to when you call a servo.rest()  
+`**[MOUTHCONTROL]**` > activate a software jaw movement while robot speaking  
+`**[AUDIOSIGNALPROCESSING]**` > realtime jaw movement based on signal audio  
+`**[SERVO_INVERTED]**` > you can invert a servo here  
+`**[MINIMUM_MAP_INPUT]**` > used to tweak the map calculation  
+`**[MAX_VELOCITY]**` > The maximum speed your servo can move without breaking anything
+`**[SERVO_PIN]**` > force a non standard Inmoov pin  
 
 
 ***
