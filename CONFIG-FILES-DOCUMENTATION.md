@@ -34,7 +34,7 @@ Inside main folder (myrobotlab\inmoov\config\**_inmoov.config**)
 `AWSSecretKey=XXX/YYY`    
 
 ; voiceRss use language only cant change the voice : http://myrobotlab.org/service/MarySpeech  
-VoiceRssApi=XXX  
+`VoiceRssApi=XXX`  
 
 ; LocalSpeech : use local voices ( 0,1,2 etc ) : http://myrobotlab.org/service/LocalSpeech  
 ; LocalSpeech : use local macOs say command  
@@ -46,7 +46,7 @@ VoiceRssApi=XXX
 [VOCAL]  
 **IsMute** ( don’t speak about robot startup routine )  
 `IsMute=False`  
-True / False  ;talk about starting actions
+True / False  ;talk about starting actions  
 
 [GENERAL]  
 `LoadingPicture` >   myrobotlab logo at startup   
