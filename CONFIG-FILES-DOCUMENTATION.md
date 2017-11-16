@@ -78,15 +78,15 @@ True / False
 
 # SKELETON CONFIGURATION  
   
-`**[SERVO_MINIMUM_MAP_OUTPUT]**` > your servos minimal limits    
-`**[SERVO_MAXIMUM_MAP_OUTPUT]**` > your servos maximal limits  
-`**[SERVO_REST_POSITION]**` > the position your want the servo to move to when you call a servo.rest()  
-`**[MOUTHCONTROL]**` > activate a software jaw movement while robot speaking  
-`**[AUDIOSIGNALPROCESSING]**` > realtime jaw movement based on signal audio  
-`**[SERVO_INVERTED]**` > you can invert a servo here  
-`**[MINIMUM_MAP_INPUT]**` > used to tweak the map calculation  
-`**[MAX_VELOCITY]**` > The maximum speed your servo can move without breaking anything
-`**[SERVO_PIN]**` > force a non standard Inmoov pin  
+`[SERVO_MINIMUM_MAP_OUTPUT]` > your servos minimal limits    
+`[SERVO_MAXIMUM_MAP_OUTPUT]` > your servos maximal limits  
+`[SERVO_REST_POSITION]` > the position your want the servo to move to when you call a servo.rest()  
+`[MOUTHCONTROL]` > activate a software jaw movement while robot speaking  
+`[AUDIOSIGNALPROCESSING]` > realtime jaw movement based on signal audio  
+`[SERVO_INVERTED]` > you can invert a servo here  
+`[MINIMUM_MAP_INPUT]` > used to tweak the map calculation  
+`[MAX_VELOCITY]` > The maximum speed your servo can move without breaking anything
+`[SERVO_PIN]` > force a non standard Inmoov pin  
 
 
 ***
