@@ -100,13 +100,13 @@ Exemple : **skeleton_head.config.default**
   
 ## **NeoPixel.config** :  
 
-**isNeopixelActivated** > functionality activation  
+`isNeopixelActivated` > functionality activation  
 True/False  
-**NeopixelMaster** > On which arduino RX/TX the neopixel is connected ?    
+`NeopixelMaster` > On which arduino RX/TX the neopixel is connected ?    
 left/right  
-**NeopixelMasterPort** > On which RX/TX port the neopixel is connected ? 
+`NeopixelMasterPort` > On which RX/TX port the neopixel is connected ? 
 COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
-**pin** > On which pin the neopixel is connected ?  
+`pin` > On which pin the neopixel is connected ?  
 
 ## **NervoBoardRelay.config** :  
 Useful to control the power of your nervoboard with a relay
