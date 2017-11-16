@@ -134,6 +134,16 @@ COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
 
 `isChatbotActivated=True` > Activated by default
 
+## **ultraSonicSensor.config** :  
+
+http://myrobotlab.org/service/UltrasonicSensor
+
+[MAIN]  
+`ultraSonicSensorActivated=False`  
+`ultraSonicSensorArduino=left` : left or right  
+trigPin=29  
+echoPin=33  
+
 ## **NervoBoardRelay.config** :  
 Useful to control the power of your nervoboard with a relay
 
