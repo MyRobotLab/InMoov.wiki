@@ -1,9 +1,11 @@
   
 All personal parameters are stored into config files.  
-If you want to code your own program from scratch, you can get some raw scripts here, this ultimate references : http://myrobotlab.org/matrix.php?branch=develop  
+
 Personal parameters are for example : servo map, arduino ports, language etc...  
 On first start, config files have a .default extension and are renamed to .config, only if a .config file does not exist.  
-It is useful to easily update the whole script anytime, without losing personal parameters.  
+It is useful to easily update the whole script anytime, without losing personal parameters. 
+
+If you want to understand how services works or code your own program from scratch, you can get some raw scripts here, this ultimate references : http://myrobotlab.org/matrix.php?branch=develop   
 
 # MAIN CONFIGURATION
 
