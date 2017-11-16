@@ -89,8 +89,13 @@ Exemple : **skeleton_head.config.default**
 `[MINIMUM_MAP_INPUT]` > used to tweak the map calculation  
 `[MAX_VELOCITY]` > The maximum speed your servo can move without breaking anything
 `[SERVO_PIN]` > force a non standard Inmoov pin  
-
-
+  
+;robot move the jaw while speaking  
+[MOUTHCONTROL]  
+`MouthControlActivated=True`  
+;How much the jaw move ( after map )  
+`MouthControlJawMin=0`  
+`MouthControlJawMax=100`  
 
 
 ***
