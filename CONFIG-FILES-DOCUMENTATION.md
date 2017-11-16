@@ -127,6 +127,10 @@ left/right
 COMx for usb / Serialx for rx-tx ( Serial is case sensitive )
 `pin` > On which pin the neopixel is connected ?  
 
+## **Chatbot.config** :  
+
+`isChatbotActivated=True` > Activated by default
+
 ## **NervoBoardRelay.config** :  
 Useful to control the power of your nervoboard with a relay
 
