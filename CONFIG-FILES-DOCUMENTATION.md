@@ -83,7 +83,7 @@ True / False
 
 ;----------------------------- SERVICES CONFIGURATION ----------------------------------------  
   
-**# NeoPixel.config** :  
+# **NeoPixel.config** :  
 
 **isNeopixelActivated** > functionality activation  
 True/False  
