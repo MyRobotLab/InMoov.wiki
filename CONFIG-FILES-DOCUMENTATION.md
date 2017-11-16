@@ -27,15 +27,19 @@ Inside main folder (myrobotlab\inmoov\config\**_inmoov.config**)
 **MyvoiceType** > Name of the tts voice  
 `MyvoiceType=cmu-bdl-hsmm`  
 ; Voices are automatic donwloaded
+
 ; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support  
 ; amazon polly :  http://myrobotlab.org/service/Polly  
 `AWSAccessKeyId=XXX`  
 `AWSSecretKey=XXX/YYY`    
-; voiceRss use language only cant change the voice : http://myrobotlab.org/service/MarySpeech
-VoiceRssApi=XXX
+
+; voiceRss use language only cant change the voice : http://myrobotlab.org/service/MarySpeech  
+VoiceRssApi=XXX  
+
 ; LocalSpeech : use local voices ( 0,1,2 etc ) : http://myrobotlab.org/service/LocalSpeech  
 ; LocalSpeech : use local macOs say command  
-; IndianTts : http://myrobotlab.org/service/IndianTts
+
+; IndianTts : http://myrobotlab.org/service/IndianTts  
 `IndianTtsApi=`  
 `IndianTtsUserId= `  
   
