@@ -79,7 +79,10 @@ inside **service_6_Arduino.config**
 # SKELETON CONFIGURATION  
 
 You can setup each skeleton parts from corresponding skeleton .config file.  
-Exemple : **skeleton_head.config.default**
+Exemple : **skeleton_head.config.default**  
+
+[MAIN]  
+`isHeadActivated=False` : Activate or not skeleton part  
   
 `[SERVO_MINIMUM_MAP_OUTPUT]` > your servos minimal limits    
 `[SERVO_MAXIMUM_MAP_OUTPUT]` > your servos maximal limits  
