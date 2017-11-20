@@ -18,7 +18,7 @@ _KINECT SDK_ ( if you have one , it is important you do it now ) - https://www.m
 2/ Set the Port com of your Arduino(s) in device manager to 115200 BAUD.  
 3/ Create a new folder **mrl** on root of your disk ( no spaces !! )    
 4/ Download myrobotlab.jar beta : http://34.201.4.170/deploy/develop/myrobotlab.jar  
-5/ Download the launcher : https://raw.githubusercontent.com/MyRobotLab/inmoov/develop/START_INMOOV.bat 
+5/ Download the launcher : ( right click, save as ) : https://raw.githubusercontent.com/MyRobotLab/inmoov/develop/START_INMOOV.bat  
 ( linux / macOs - don't forget chmod 777 ./start_inmoov.sh : https://raw.githubusercontent.com/MyRobotLab/inmoov/develop/start_inmoov.sh )  
 ![](http://myai.cloud/pic/mrlsetup.png)  
 6/ Click START_INMOOV.bat and wait until Inmoov said "Hello".  
