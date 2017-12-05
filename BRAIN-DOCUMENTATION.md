@@ -6,7 +6,7 @@
 
 **CHATBOT KNOWLEDGE SEMANTIC**  
 
-![](http://www.myai.cloud/pic/brain_knowledge_semantic2.png)
+![](http://www.myai.cloud/pic/brain_knowledge_semantic3.png)
 **INMOOV LIFE **  
 ![](http://www.myai.cloud/pic/inmoovbrain.png)
 
