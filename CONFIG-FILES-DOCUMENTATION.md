@@ -20,32 +20,10 @@ Inside main folder (myrobotlab\inmoov\config\**_inmoov.config**)
 ; Virtual: virtual arduino and inmoov !
 
 **TTS** > Language of ear,mouth and chatbot folder  
-`MyLanguage=en`  
+`Language=en`  
 ; en,fr,es,de,nl,ru,hi
 
-**MyvoiceTTS** > text to speech engine  
-`MyvoiceTTS=MarySpeech`  
-; you can use MarySpeech,Polly,VoiceRss,LocalSpeech,IndianTts
-
-**MyvoiceType** > Name of the tts voice  
-`MyvoiceType=cmu-bdl-hsmm`  
-; Voices are automatic donwloaded
-
-; MaryTTS voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support  
-; amazon polly :  http://myrobotlab.org/service/Polly  
-`AWSAccessKeyId=XXX`  
-`AWSSecretKey=XXX/YYY`    
-
-; voiceRss use language only cant change the voice : http://myrobotlab.org/service/MarySpeech  
-`VoiceRssApi=XXX`  
-
-; LocalSpeech : use local voices ( 0,1,2 etc ) : http://myrobotlab.org/service/LocalSpeech  
-; LocalSpeech : use local macOs say command  
-
-; IndianTts : http://myrobotlab.org/service/IndianTts  
-`IndianTtsApi=`  
-`IndianTtsUserId= `  
-  
+ 
 [VOCAL]  
 **IsMute** ( don’t speak about robot startup routine )  
 `IsMute=False`  
@@ -66,6 +44,31 @@ True / False
 
 ***
 
+
+# MOUTH CONFIGURATION  
+  
+inside **service_5_Mouth.config**
+
+[TTS]
+
+`Speechengine=MarySpeech`
+
+; you can use : 
+;MarySpeech : open source TTS : http://myrobotlab.org/service/MarySpeech
+;LocalSpeech : Local operating system TTS : http://myrobotlab.org/service/LocalSpeech
+;Polly : [NEED API KEY AccessKey (apiKey1) and SecretKey (apiKey2)] http://myrobotlab.org/service/Polly
+;VoiceRss : [NEED API KEY (apiKey1)] Free cloud service : http://myrobotlab.org/service/VoiceRss
+;IndianTts : [NEED API KEY (apiKey1) and userid (apiKey2)] Hindi support : http://myrobotlab.org/service/IndianTts
+
+`VoiceName=cmu-bdl-hsmm`
+
+; MarySpeech voices - take HSMM ones - http://myrobotlab.org/content/marytts-multi-language-support
+; LocalSpeech : use local windows voices/macOs ( 0,1,2 etc ) print mount.getVoices()
+; amazon polly :  http://docs.aws.amazon.com/polly/latest/dg/voicelist.html
+
+[API_KEY]
+`apiKey1=`
+`apiKey2=`
 
 # ARDUINO CONFIGURATION  
   
