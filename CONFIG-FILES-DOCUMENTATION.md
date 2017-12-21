@@ -19,12 +19,11 @@ Inside main folder (myrobotlab\inmoov\config\**_inmoov.config**)
 ; Full: Both side arduinos connected  
 ; Virtual: virtual arduino and inmoov !
 
-**TTS** > Language of ear,mouth and chatbot folder  
+Language of ear,mouth and chatbot folder  
 `Language=en`  
 ; en,fr,es,de,nl,ru,hi
 
  
-[VOCAL]  
 **IsMute** ( don’t speak about robot startup routine )  
 `IsMute=False`  
 True / False  ;talk about starting actions  
