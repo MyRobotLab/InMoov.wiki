@@ -1,7 +1,7 @@
 There is 3 functionalities impacted by globalisation  
 
 - System language and autodiagnostic  
-https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePack
+https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePack  
 You can find inside text files to translate. Exemple :  
 languagePack\en  
 **lang_alert**="Alert! can I have your attention please ! "  
