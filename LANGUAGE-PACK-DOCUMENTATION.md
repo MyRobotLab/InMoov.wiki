@@ -4,7 +4,7 @@ There is 3 functionalities impacted by globalisation
 https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePack  
 You can find inside text files to translate. Exemple :  
 languagePack\en  
-**lang_alert**="Alert! can I have your attention please ! "  
+**lang_alert**="Alert! can I have your attention please ! "    
 -->  
 languagePack\it  
 **lang_alert**="Mettere in guardia! posso avere la vostra attenzione per favore "  
