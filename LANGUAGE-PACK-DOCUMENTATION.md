@@ -31,7 +31,10 @@ _inmoovChatBot.aiml . Inside this file you can find "First initialization" routi
 
 Ohh, if you find something like : SYSTEM_XXX , don't translate it ! This is used by the system. Just translate the awnsers . Ex :  
 <pattern>SYSTEM_SAY_HELLO</pattern>  
-`<srai>HI</srai>` ( english )  // `<srai>salut</srai>` ( Français ) // etc ...
+`<srai>HI</srai>` ( english )  // `<srai>salut</srai>` ( Français ) // etc ...  
+
+  
+If you translate something dont forget to share your mods for others on github ! ( develop branch )
 
 
 
