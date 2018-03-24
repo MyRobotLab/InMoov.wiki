@@ -15,7 +15,7 @@ languagePack\it
 - Chatbot  
 https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/inmoovVocal/bots  
   
-About chatbot, there is 2 things.  
+About chatbot, there are 2 things.  
 - Global chatbot, this is the brain of your robot. You ask something and robot awnser you.  You can translate other language chatbot, or write your own.  
 - Inmoov files. Like : 
 _inmoovGestures.aiml . This is a common file related to InMoov. This one is very important because inside you can find every "gestures" used by inmoov. Like "Da Vinci" or "Open you left hand" .  
