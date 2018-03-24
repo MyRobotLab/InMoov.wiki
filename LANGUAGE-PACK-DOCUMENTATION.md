@@ -21,7 +21,7 @@ About chatbot, there is 2 things.
 _inmoovGestures.aiml . This is a common file related to InMoov. This one is very important because inside you can find every "gestures" used by inmoov. Like "Da Vinci" or "Open you left hand" .  
 Exemple :  
 ( chatobot/en )  
-`<pattern>OPEN YOUR RIGHT HAND</pattern>`
+`<pattern>OPEN YOUR RIGHT HAND</pattern>`  
 -->  
 ( chatbot/it )  
 `<pattern>APRI LA TUA MANO DESTRA</pattern>`
