@@ -1,4 +1,4 @@
-There are 3 functionalities impacted by globalisation for InMoov service    
+Check list for globalisation inside InMoov service    
 
 - 1/ System language and autodiagnostic  
 https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePack  
