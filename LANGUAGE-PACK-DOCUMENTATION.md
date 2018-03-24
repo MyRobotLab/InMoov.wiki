@@ -1,18 +1,29 @@
-This script can be easy globalized if you want to contribute or correct english speling errors , sorry for them :) 
-Just create a new folder based on language used by webkit and mouth service ( exemple de, fr, en ... )
-
 There is 3 functionalities impacted by globalisation  
 
 - System language and autodiagnostic  
-https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePack  
+https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePack
+You can find inside text files to translate. Exemple :  
+languagePack\en  
+**lang_alert**="Alert! can I have your attention please ! "  
+-->  
+languagePack\it  
+**lang_alert**="Mettere in guardia! posso avere la vostra attenzione per favore "  
 
-- Basical ear.addCommands  
-https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/inmoovVocal/ear.addCommand
+
+- ear.addCommands ( to refactor )  
 
 - Chatbot  
 https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/inmoovVocal/bots  
+  
+About chatbot, there is 2 things.  
+- Global chatbot, this is the brain of your robot. You ask something and robot awnser you.  
+- Inmoov files. Like : 
+_inmoovGestures.aiml . This is a common file related to InMoov. This one is very important because inside you can find every "gestures" used by inmoov. Like "Da Vinci" or "Open you left hand" .  
+_inmoovChatBot.aiml . Inside this file you can find "First initialization" routine. 
 
-We can find basical globalized aiml here : http://alicebot.wikidot.com/
+Ohh, if you find something like : SYSTEM_XXX , don't translate it ! This is used by the system. Just translate the awnsers . Ex :  
+<pattern>SYSTEM_SAY_HELLO</pattern>  
+<srai>HI</srai> ( english )  // <srai>salut</srai> ( Français ) // etc ...
 
 
 
