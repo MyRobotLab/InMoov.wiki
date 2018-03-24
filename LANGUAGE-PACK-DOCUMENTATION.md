@@ -29,7 +29,7 @@ Exemple :
 
 _inmoovChatBot.aiml . Inside this file you can find "First initialization" routine. https://github.com/MyRobotLab/inmoov/blob/master/InMoov/chatbot/bots/en/aiml/_inmoovChatbot.aiml#L38  
 
-Ohh, if you find something like : SYSTEM_XXX , don't translate it ! This is used by the system. Just translate the awnsers . Ex :  https://github.com/MyRobotLab/inmoov/blob/master/InMoov/chatbot/bots/en/aiml/_inmoovChatbot.aiml#L179
+Ohh, if you find something like : SYSTEM_XXX , don't translate it ! This is used by the system. Just translate the awnsers . Ex :  https://github.com/MyRobotLab/inmoov/blob/master/InMoov/chatbot/bots/en/aiml/_inmoovChatbot.aiml#L179  
 <pattern>SYSTEM_SAY_HELLO</pattern>  
 `<srai>HI</srai>` ( english )  // `<srai>salut</srai>` ( Français ) // etc ...  
 
