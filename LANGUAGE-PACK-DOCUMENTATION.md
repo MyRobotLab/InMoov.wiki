@@ -1,6 +1,6 @@
 There are 3 functionalities impacted by globalisation for InMoov service    
 
-- System language and autodiagnostic  
+- 1/ System language and autodiagnostic  
 https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/system/languagePack  
 You can find inside text files to translate. Exemple, file Errors.lang :  
 languagePack\en  
@@ -10,9 +10,9 @@ languagePack\it
 **lang_alert**="Mettere in guardia! posso avere la vostra attenzione per favore "  
 
 
-- ear.addCommands ( to refactor )  
+- 2/ ear.addCommands ( to refactor )  
 
-- Chatbot  
+- 3/ Chatbot  
 https://github.com/MyRobotLab/inmoov/tree/master/InmoovScript/inmoovVocal/bots  
   
 About chatbot, there are 2 things.  
