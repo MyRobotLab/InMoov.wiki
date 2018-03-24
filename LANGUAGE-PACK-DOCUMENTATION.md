@@ -21,17 +21,17 @@ About chatbot, there is 2 things.
 _inmoovGestures.aiml . This is a common file related to InMoov. This one is very important because inside you can find every "gestures" used by inmoov. Like "Da Vinci" or "Open you left hand" .  
 Exemple :  
 ( chatobot/en )  
-<pattern>OPEN YOUR RIGHT HAND</pattern>  
+`<pattern>OPEN YOUR RIGHT HAND</pattern>`
 -->  
 ( chatbot/it )  
-<pattern>APRI LA TUA MANO DESTRA</pattern>  
+`<pattern>APRI LA TUA MANO DESTRA</pattern>`
 
 
 _inmoovChatBot.aiml . Inside this file you can find "First initialization" routine. 
 
 Ohh, if you find something like : SYSTEM_XXX , don't translate it ! This is used by the system. Just translate the awnsers . Ex :  
 <pattern>SYSTEM_SAY_HELLO</pattern>  
-<srai>HI</srai> ( english )  // <srai>salut</srai> ( Français ) // etc ...
+`<srai>HI</srai>` ( english )  // `<srai>salut</srai>` ( Français ) // etc ...
 
 
 
