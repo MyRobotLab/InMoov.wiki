@@ -13,7 +13,8 @@ _KINECT SDK_ ( if you have one , it is important you do it now ) - https://www.m
 3/ Create a new folder **mrl** on root of your disk ( no spaces !! )    
 4/ Download myrobotlab.jar stable : https://github.com/MyRobotLab/myrobotlab/releases/tag/1.0.2693
 5/ Download the launcher : ( right click, save as ) : https://raw.githubusercontent.com/MyRobotLab/inmoov/master/START_INMOOV.bat  
-( linux / macOs - don't forget chmod 777 ./start_inmoov.sh : https://raw.githubusercontent.com/MyRobotLab/inmoov/master/start_inmoov.sh )  
+( linux / macOs - don't forget chmod 777 ./start_inmoov.sh : https://raw.githubusercontent.com/MyRobotLab/inmoov/master/start_inmoov.sh )
+Mac_oS make sure java jdk is installed!  
 ![](http://myai.cloud/pic/mrlsetup.png)  
 6/ Click START_INMOOV.bat and wait until Inmoov said "Hello".  
 7/ Close MRL and put MRLcomm.ino in your arduino from C:\MRL\resource\Arduino\MRLComm  
